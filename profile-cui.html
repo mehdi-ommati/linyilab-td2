@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prof. Yulei Cui | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background-color:#0a0a0a; color:#e0e0e0; line-height:1.6; }
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; }
+  .nav-left { display:flex; align-items:center; gap:20px; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; font-size:1.05rem; }
+  .back-btn:hover { text-decoration:underline; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; font-size:0.9rem; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+  .profile-hero { background-image:linear-gradient(rgba(0,0,0,0.75),rgba(10,10,10,1)),url('assets/images/cui-bg.jpg'); background-size:cover; background-position:center; padding:80px 40px; display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+  .hero-avatar { width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #00d4ff; box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+  .hero-text { max-width:820px; }
+  .hero-text h1 { font-size:2.8rem; margin:0 0 10px 0; color:#fff; }
+  .hero-text h2 { font-size:1.3rem; margin:0 0 18px 0; color:#00d4ff; font-weight:500; }
+  .hero-text p { font-size:1.05rem; color:#ccc; max-width:720px; }
+  .container { max-width:1100px; margin:0 auto; padding:60px 20px; }
+  .section-title { font-size:1.9rem; color:#fff; border-bottom:2px solid #00d4ff; padding-bottom:10px; margin-bottom:28px; display:inline-block; }
+  .text-block { font-size:1.02rem; color:#d0d0d0; margin-bottom:36px; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:26px; margin-bottom:46px; }
+  .card { background:#151515; padding:24px; border-radius:12px; border:1px solid #333; }
+  .card h3 { color:#00d4ff; margin-top:0; font-size:1.15rem; }
+  .card ul { padding-left:20px; color:#d0d0d0; margin:0; }
+  .card li { margin-bottom:9px; }
+  .pub-item { background:#111; padding:18px 20px; border-left:4px solid #00d4ff; margin-bottom:14px; border-radius:0 8px 8px 0; color:#d0d0d0; }
+  .pub-item strong { color:#fff; }
+  .pub-item em { color:#aaa; }
+  .timeline-item { border-left:2px solid #333; padding:0 0 22px 22px; position:relative; }
+  .timeline-item::before { content:''; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%; background:#00d4ff; }
+  .timeline-item .year { color:#00d4ff; font-weight:bold; font-size:0.95rem; }
+  .timeline-item .place { color:#fff; font-weight:600; }
+  .timeline-item .desc { color:#bbb; font-size:0.95rem; }
+  .academic-links a { display:inline-block; margin:0 18px 12px 0; color:#00d4ff; text-decoration:none; font-weight:bold; }
+  .academic-links a:hover { text-decoration:underline; }
+  footer { text-align:center; padding:36px; border-top:1px solid #333; color:#666; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <div class="nav-left">
+    <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  </div>
+  <div class="nav-left">
+    <span style="color:#888;" data-en="School of Medicine · Linyi University" data-zh="临沂大学 · 医学院">School of Medicine · Linyi University</span>
+    <button class="lang-toggle" id="langToggle" type="button">中文</button>
+  </div>
+</nav>
+
+<header class="profile-hero">
+  <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" class="hero-avatar">
+  <div class="hero-text">
+    <h1>Yulei Cui, Ph.D.</h1>
+    <h2 data-en="Associate Professor · Master's Supervisor" data-zh="副教授 · 硕士生导师">Associate Professor · Master's Supervisor</h2>
+    <p data-en="A Shandong Province 'Youth Innovation Team' leader and Shandong Postdoctoral Innovative Talent, recipient of the 2026 Springer Nature Outstanding Editor Award. His research focuses on targeted anti-fibrotic drug discovery, the development of natural medicinal resources, and the active-substance basis of traditional Chinese medicine compounds." data-zh="山东省高等学校“青创团队计划”团队负责人、山东省博士后创新人才、2026 年度施普林格·自然杰出编辑奖获得者。研究方向包括组织器官纤维化靶向药物筛选与作用机制、天然药用资源开发与利用，以及中药复方治疗复杂疾病的活性物质基础与作用机制。">A Shandong Province 'Youth Innovation Team' leader and Shandong Postdoctoral Innovative Talent, recipient of the 2026 Springer Nature Outstanding Editor Award. His research focuses on targeted anti-fibrotic drug discovery, the development of natural medicinal resources, and the active-substance basis of traditional Chinese medicine compounds.</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title" data-en="Honors &amp; Professional Roles" data-zh="荣誉与学术任职">Honors &amp; Professional Roles</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🏆 Honors" data-zh="🏆 荣誉称号">🏆 Honors</h3>
+      <ul>
+        <li data-en="Shandong Province 'Youth Innovation Team' Leader" data-zh="山东省高等学校“青创团队计划”团队负责人">Shandong Province 'Youth Innovation Team' Leader</li>
+        <li data-en="Shandong Postdoctoral Innovative Talent" data-zh="山东省博士后创新人才">Shandong Postdoctoral Innovative Talent</li>
+        <li data-en="2026 Springer Nature Outstanding Editor Award" data-zh="2026 年度施普林格·自然杰出编辑奖">2026 Springer Nature Outstanding Editor Award</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="🎖️ Memberships &amp; Expertise" data-zh="🎖️ 学会任职与专家身份">🎖️ Memberships &amp; Expertise</h3>
+      <ul>
+        <li data-en="Board member, Chinese Ethnic Medicine Association (Formula–Dose–Effect Division)" data-zh="中国民族医药学会方药量效研究分会理事">Board member, Chinese Ethnic Medicine Association (Formula–Dose–Effect Division)</li>
+        <li data-en="Ministry of Education thesis review expert" data-zh="教育部学位论文评审专家">Ministry of Education thesis review expert</li>
+        <li data-en="Linyi Food Industry Association expert; Linyi Rural Revitalization Sci-Tech Commissioner" data-zh="临沂市食品工业协会专家；临沂市乡村振兴科技特派员">Linyi Food Industry Association expert; Linyi Rural Revitalization Sci-Tech Commissioner</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="📝 Young Editorial Board (SCI)" data-zh="📝 SCI 期刊青年编委">📝 Young Editorial Board (SCI)</h3>
+      <ul>
+        <li><em>Chinese Herbal Medicines</em></li>
+        <li><em>Food Production, Processing and Nutrition</em></li>
+        <li><em>Journal of Future Foods</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Interests" data-zh="研究方向">Research Interests</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🎯 Anti-Fibrotic Targeted Drugs" data-zh="🎯 抗纤维化靶向药物">🎯 Anti-Fibrotic Targeted Drugs</h3>
+      <p data-en="Screening of targeted drugs against organ/tissue fibrosis and elucidation of their mechanisms." data-zh="组织器官纤维化靶向药物筛选与作用机制研究。">Screening of targeted drugs against organ/tissue fibrosis and elucidation of their mechanisms.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🌿 Natural Medicinal Resources" data-zh="🌿 天然药用资源">🌿 Natural Medicinal Resources</h3>
+      <p data-en="Development and utilization of natural medicinal resources." data-zh="天然药用资源开发与利用。">Development and utilization of natural medicinal resources.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🧪 TCM Compound Mechanisms" data-zh="🧪 中药复方机制">🧪 TCM Compound Mechanisms</h3>
+      <p data-en="Active-substance basis and mechanisms of TCM compounds in treating complex diseases." data-zh="中药复方治疗复杂疾病的活性物质基础和作用机制研究。">Active-substance basis and mechanisms of TCM compounds in treating complex diseases.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🌱 Cultivation &amp; Processing" data-zh="🌱 栽培与炮制">🌱 Cultivation &amp; Processing</h3>
+      <p data-en="Effects of cultivation, primary processing and preparation on medicinal quality and efficacy." data-zh="中药材栽培、初加工和炮制对药材品质和药效的影响。">Effects of cultivation, primary processing and preparation on medicinal quality and efficacy.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Education &amp; Work Experience" data-zh="教育和工作经历">Education &amp; Work Experience</h2>
+  <div class="text-block">
+    <div class="timeline-item"><span class="year">2023.01 – present</span> — <span class="place" data-en="Associate Professor, Linyi University" data-zh="临沂大学，副教授">Associate Professor, Linyi University</span></div>
+    <div class="timeline-item"><span class="year">2022.01 – 2022.12</span> — <span class="place" data-en="Postdoctoral Researcher, Linyi People's Hospital" data-zh="临沂市人民医院，博士后">Postdoctoral Researcher, Linyi People's Hospital</span></div>
+    <div class="timeline-item"><span class="year">2019.07 – 2023.01</span> — <span class="place" data-en="Lecturer, Linyi University" data-zh="临沂大学，讲师">Lecturer, Linyi University</span></div>
+    <div class="timeline-item"><span class="year">2014.09 – 2019.06</span> — <span class="place" data-en="Ph.D. (combined M.S.–Ph.D.), University of Chinese Academy of Sciences" data-zh="中国科学院大学，硕博连读（博士）">Ph.D. (combined M.S.–Ph.D.), University of Chinese Academy of Sciences</span></div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Projects" data-zh="承担的主要科研项目">Research Projects</h2>
+  <div class="text-block">
+    <ul style="padding-left:20px; color:#d0d0d0;">
+      <li data-en="NSFC General Program (No. 82675355), 2027–2029, active, PI." data-zh="国家自然科学基金面上项目（82675355），2027–2029，在研，主持。">NSFC General Program (No. 82675355), 2027–2029, active, PI.</li>
+      <li data-en="Shandong Provincial Natural Science Foundation General Program (No. ZR2024MH248), 2025–2027, active, PI." data-zh="山东省自然科学基金面上项目（ZR2024MH248），2025–2027，在研，主持。">Shandong Provincial Natural Science Foundation General Program (No. ZR2024MH248), 2025–2027, active, PI.</li>
+      <li data-en="Shandong Higher Education Youth Innovation Technology Support Plan (No. 2023KJ217), 2024–2026, completed, PI." data-zh="山东省高等学校青创科技支持计划（2023KJ217），2024–2026，结题，主持。">Shandong Higher Education Youth Innovation Technology Support Plan (No. 2023KJ217), 2024–2026, completed, PI.</li>
+      <li data-en="NSFC Youth Program (No. 82204762), 2023–2025, completed, PI." data-zh="国家自然科学基金青年项目（82204762），2023–2025，结题，主持。">NSFC Youth Program (No. 82204762), 2023–2025, completed, PI.</li>
+      <li data-en="China Postdoctoral Science Foundation General Program (No. 2022M721984), 2023–2024, completed, PI." data-zh="中国博士后科学基金面上资助项目（2022M721984），2023–2024，结题，主持。">China Postdoctoral Science Foundation General Program (No. 2022M721984), 2023–2024, completed, PI.</li>
+      <li data-en="Linyi University High-Level Doctoral Start-up Fund (No. LYDX2019BS055), 2019–2024, completed, PI." data-zh="临沂大学高水平博士启动基金（LYDX2019BS055），2019–2024，结题，主持。">Linyi University High-Level Doctoral Start-up Fund (No. LYDX2019BS055), 2019–2024, completed, PI.</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title" data-en="Selected Publications" data-zh="代表性学术成果">Selected Publications</h2>
+  <div class="text-block"><p data-en="Published 40+ academic papers. Representative high-impact and corresponding-author works:" data-zh="发表论文 40 余篇，代表性高影响力及通讯作者论文：">Published 40+ academic papers. Representative high-impact and corresponding-author works:</p></div>
+  
+  <div class="pub-item">
+    <strong>Guanheng Wang, Lin Li, Biao Xue, Yu Li, Yaling Zhang, Jiapeng Wang, <strong>Yulei Cui*</strong>, Chunlei Li*, Xiuwen Zheng*</strong> — A pH-Responsive Nanoplatform Inducing Synergistic Cuproptosis and Pyroptosis Reprograms the Immunosuppressive Tumor Microenvironment for Enhanced Immunotherapy. <em>ACS Applied Nano Materials</em>, 2026, 9, 3752–3765.
+  </div>
+  <div class="pub-item">
+    <strong>Tao Yan, Guiqiong Kang, Yun Meng, Liping Zhang, Qing Jiang, Na Shen, Huadong Li, Meifeng Xu, Lili Yu, Guangpu Ni, Haofeng Ma, Feng Guo*, <strong>Yulei Cui*</strong>, Fengyuan Che*</strong> — Qinglongyi nanoparticles alleviate neuroinflammation and promote neuronal survival by inhibiting neuronal ferroptosis in intracerebral hemorrhage. <em>International Immunopharmacology</em>, 2025, 159, 114945.
+  </div>
+  <div class="pub-item">
+    Na Shen, Xinyang Su, Huawei Xin, <strong>Yulei Cui*</strong> — Profiling dynamic alterations of bioactive metabolites and quinones in response to moisture loss stress during the drying process of rhubarb. <em>Food Bioscience</em>, 2025, 72, 107570.
+  </div>
+  <div class="pub-item">
+    Na Shen, Ziyao Shao, Huawei Xin, Fengyuan Che*, <strong>Yulei Cui*</strong> — Exploring TβRI inhibitors from <em>Arenaria kansuensis</em> based on 3D-QSAR, molecular docking and molecular dynamics simulation, and anti-pulmonary fibrosis mechanism validation. <em>Journal of Ethnopharmacology</em>, 2025, 337, 118788.
+  </div>
+  <div class="pub-item">
+    Yao Liu, Na Shen, Huawei Xin, Lili Yu, Qing Xu, <strong>Yulei Cui*</strong> — Unsaturated fatty acids in natural edible resources: classification, biosynthesis, biological activities and application. <em>Food Bioscience</em>, 2023, 53, 102790. <span style="color:#00d4ff; font-weight:bold;">(ESI Highly-Cited Paper)</span>
+  </div>
+  <div class="pub-item">
+    Yanxia Liu, Wanqing Sun, Na Shen, Wenhua Hao, Huawei Xin, Fengyuan Che*, <strong>Yulei Cui*</strong> — Network pharmacology and molecular docking combined with widely targeted metabolomics for <em>Euphorbia helioscopia</em> seeds against pulmonary fibrosis. <em>Computers in Biology and Medicine</em>, 2023, 160, 107007.
+  </div>
+  <div class="pub-item">
+    <strong>Cui Yulei</strong>, Xin Huawei, Tao Yanduo, Mei Lijuan*, Wang Zhen* — <em>Arenaria kansuensis</em> attenuates pulmonary fibrosis in mice via activation of Nrf2 and inhibition of NF-κB/TGF-β1/Smad2/3. <em>Phytotherapy Research</em>, 2020, 35(2), 974–986.
+  </div>
+  <div class="pub-item">
+    <strong>Cui Yulei</strong>, Jiang Lei, Yu Ruitao, Shao Yun, Mei Lijuan*, Tao Yanduo* — β-carboline alkaloids attenuate bleomycin-induced pulmonary fibrosis by inhibiting NF-κB/p65 phosphorylation and EMT. <em>Journal of Ethnopharmacology</em>, 2019, 243, 112096.
+  </div>
+
+  <!-- Contact & Academic Profiles Section -->
+  <h2 class="section-title" data-en="Contact & Academic Profiles" data-zh="联系方式与学术主页">Contact & Academic Profiles</h2>
+  <div class="academic-links">
+    <a href="https://orcid.org/0000-0002-9777-2431" target="_blank">ORCID</a>
+    <a href="mailto:cuiyulei@lyu.edu.cn">Email: cuiyulei@lyu.edu.cn</a>
+    <a href="https://yxy.lyu.edu.cn/2022/0818/c12182a203857/page.htm" target="_blank" data-en="Official Linyi University Profile ↗" data-zh="临沂大学官方主页 ↗">Official Linyi University Profile ↗</a>
+  </div>
+
+</div> <!-- closes the main .container -->
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+(function(){
+  var lang='en';
+  var btn=document.getElementById('langToggle');
+  function setLang(n){
+    lang=n;
+    document.documentElement.lang = n==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){ el.innerHTML = el.dataset[n]; });
+    btn.textContent = n==='en' ? '中文' : 'EN';
+  }
+  btn.addEventListener('click', function(){ setLang(lang==='en'?'zh':'en'); });
+})();
+</script>
+
+</body>
+</html>

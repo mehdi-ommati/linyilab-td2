@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Directions | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background:#0a0a0a; color:#e0e0e0; line-height:1.6; }
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; position:sticky; top:0; z-index:50; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; font-size:1.05rem; }
+  .back-btn:hover { text-decoration:underline; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+
+  .hero { padding:70px 40px 50px; text-align:center; background:linear-gradient(180deg, rgba(7,16,24,0.95), rgba(10,10,10,1)); }
+  .hero h1 { font-size:2.6rem; color:#fff; margin:0 0 15px; }
+  .hero p { color:#9fb3c8; max-width:700px; margin:0 auto; font-size:1.1rem; }
+
+  .container { max-width:1100px; margin:0 auto; padding:50px 20px; }
+
+  .direction { margin-bottom:60px; }
+  .direction-header { display:flex; align-items:center; gap:15px; margin-bottom:25px; border-bottom:2px solid #00d4ff; padding-bottom:12px; }
+  .direction-number { font-size:2rem; color:#00d4ff; font-weight:bold; min-width:50px; }
+  .direction-title { font-size:1.6rem; color:#fff; margin:0; }
+
+  .direction-description { color:#b0b0b0; font-size:1.05rem; margin-bottom:30px; line-height:1.7; }
+
+  .faculty-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:20px; }
+  .faculty-card { background:#151515; padding:20px; border-radius:12px; border:1px solid #333; text-align:center; text-decoration:none; color:inherit; transition:all 0.25s; }
+  .faculty-card:hover { transform:translateY(-4px); border-color:#00d4ff; box-shadow:0 8px 24px rgba(0,212,255,0.15); }
+  .faculty-photo { width:90px; height:90px; border-radius:50%; object-fit:cover; border:3px solid #00d4ff; margin:0 auto 12px; display:block; }
+  .faculty-name { color:#fff; font-weight:bold; font-size:1rem; margin:0 0 6px; }
+  .faculty-role { color:#00d4ff; font-size:0.85rem; margin:0 0 8px; }
+  .faculty-link { color:#00d4ff; font-size:0.8rem; text-decoration:none; }
+  .faculty-link:hover { text-decoration:underline; }
+
+  /* Inline book link style */
+  .book-inline-link {
+    color: #00d4ff;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+    font-weight: 600;
+    transition: color 0.2s, text-decoration-style 0.2s;
+  }
+  .book-inline-link:hover {
+    color: #ffffff;
+    text-decoration-style: solid;
+  }
+
+  footer { text-align:center; padding:36px; border-top:1px solid #333; color:#666; margin-top:50px; }
+
+  @media(max-width:768px) {
+    .hero h1 { font-size:2rem; }
+    .direction-title { font-size:1.3rem; }
+    .faculty-grid { grid-template-columns:repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  <button class="lang-toggle" id="langToggle" type="button">中文</button>
+</nav>
+
+<header class="hero">
+  <h1 data-en="Research Directions" data-zh="研究方向">Research Directions</h1>
+  <p data-en="Our laboratory integrates natural products, computational biology, targeted delivery, and toxicology to address challenges in drug discovery and precision medicine." data-zh="我们实验室整合天然产物、计算生物学、靶向递送和毒理学，以应对药物发现和精准医学的挑战。">Our laboratory integrates natural products, computational biology, targeted delivery, and toxicology to address challenges in drug discovery and precision medicine.</p>
+</header>
+
+<div class="container">
+
+  <!-- Direction 01: Natural Products & Medicinal Plant Science -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">01</span>
+      <h2 class="direction-title" data-en="Natural Products & Medicinal Plant Science" data-zh="天然产物与药用植物科学">Natural Products & Medicinal Plant Science</h2>
+    </div>
+    <p class="direction-description" data-en="Discovery and development of bioactive compounds from medicinal plants, including biosynthetic pathway elucidation, quality evaluation during cultivation and processing, and utilization of natural edible resources." data-zh="从药用植物中发现和开发生物活性化合物，包括生物合成途径解析、栽培和加工过程中的质量评价，以及天然食用资源的利用。">Discovery and development of bioactive compounds from medicinal plants, including biosynthetic pathway elucidation, quality evaluation during cultivation and processing, and utilization of natural edible resources.</p>
+    <div class="faculty-grid">
+      <a href="profile-xin.html" class="faculty-card">
+        <img src="assets/images/xin-placeholder.jpg" alt="Prof. Huawei Xin" class="faculty-photo">
+        <p class="faculty-name">Prof. Huawei Xin</p>
+        <p class="faculty-role" data-en="Lab Head" data-zh="实验室负责人">Lab Head</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-li.html" class="faculty-card">
+        <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" class="faculty-photo">
+        <p class="faculty-name">Prof. Zhen Li</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-shen.html" class="faculty-card">
+        <img src="assets/images/shen-placeholder.jpg" alt="Dr. Shen Na" class="faculty-photo">
+        <p class="faculty-name">Dr. Shen Na</p>
+        <p class="faculty-role" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-cui.html" class="faculty-card">
+        <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" class="faculty-photo">
+        <p class="faculty-name">Prof. Yulei Cui</p>
+        <p class="faculty-role" data-en="Associate Professor" data-zh="副教授">Associate Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-jing.html" class="faculty-card">
+        <img src="assets/images/wenhua-placeholder.jpg" alt="Dr. Wenhua Jing" class="faculty-photo">
+        <p class="faculty-name">Dr. Wenhua Jing</p>
+        <p class="faculty-role" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 02: Targeted Drug Delivery & Theranostics -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">02</span>
+      <h2 class="direction-title" data-en="Targeted Drug Delivery & Theranostics" data-zh="靶向药物递送与诊疗一体化">Targeted Drug Delivery & Theranostics</h2>
+    </div>
+    <p class="direction-description" data-en="Design of nanoscale delivery systems, polymeric nanoparticles, and lipid-based formulations for targeted tissue repair, sustained-release, and immuno-theranostic applications." data-zh="设计纳米级递送系统、聚合物纳米颗粒和脂质体制剂，用于靶向组织修复、缓释和免疫诊疗应用。">Design of nanoscale delivery systems, polymeric nanoparticles, and lipid-based formulations for targeted tissue repair, sustained-release, and immuno-theranostic applications.</p>
+    <div class="faculty-grid">
+      <a href="profile-ommati.html" class="faculty-card">
+        <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" class="faculty-photo">
+        <p class="faculty-name">Prof. M. Mehdi Ommati</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-xin.html" class="faculty-card">
+        <img src="assets/images/xin-placeholder.jpg" alt="Prof. Huawei Xin" class="faculty-photo">
+        <p class="faculty-name">Prof. Huawei Xin</p>
+        <p class="faculty-role" data-en="Lab Head" data-zh="实验室负责人">Lab Head</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-li.html" class="faculty-card">
+        <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" class="faculty-photo">
+        <p class="faculty-name">Prof. Zhen Li</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 03: Computational Biology & In Silico Discovery -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">03</span>
+      <h2 class="direction-title" data-en="Computational Biology & In Silico Discovery" data-zh="计算生物学与计算机辅助药物发现">Computational Biology & In Silico Discovery</h2>
+    </div>
+    <p class="direction-description" data-en="Integration of molecular docking, network pharmacology, 3D-QSAR, and multi-omics analysis to accelerate drug discovery, identify therapeutic targets, and elucidate mechanisms of action." data-zh="整合分子对接、网络药理学、3D-QSAR和多组学分析，以加速药物发现、识别治疗靶点并阐明作用机制。">Integration of molecular docking, network pharmacology, 3D-QSAR, and multi-omics analysis to accelerate drug discovery, identify therapeutic targets, and elucidate mechanisms of action.</p>
+    <div class="faculty-grid">
+      <a href="profile-ommati.html" class="faculty-card">
+        <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" class="faculty-photo">
+        <p class="faculty-name">Prof. M. Mehdi Ommati</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-shen.html" class="faculty-card">
+        <img src="assets/images/shen-placeholder.jpg" alt="Dr. Shen Na" class="faculty-photo">
+        <p class="faculty-name">Dr. Shen Na</p>
+        <p class="faculty-role" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-cui.html" class="faculty-card">
+        <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" class="faculty-photo">
+        <p class="faculty-name">Prof. Yulei Cui</p>
+        <p class="faculty-role" data-en="Associate Professor" data-zh="副教授">Associate Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 04: Toxicology & Environmental Health -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">04</span>
+      <h2 class="direction-title" data-en="Toxicology & Environmental Health" data-zh="毒理学与环境健康">Toxicology & Environmental Health</h2>
+    </div>
+    <p class="direction-description" data-en="Mechanistic studies on how environmental pollutants, heavy metals, and xenobiotics affect reproductive health, mitochondrial function, and organ systems, with preclinical safety evaluation." data-zh="研究环境污染物、重金属和外源物如何影响生殖健康、线粒体功能和器官系统的机制，并进行临床前安全性评价。">Mechanistic studies on how environmental pollutants, heavy metals, and xenobiotics affect reproductive health, mitochondrial function, and organ systems, with preclinical safety evaluation.</p>
+    <div class="faculty-grid">
+      <a href="profile-ommati.html" class="faculty-card">
+        <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" class="faculty-photo">
+        <p class="faculty-name">Prof. M. Mehdi Ommati</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-li.html" class="faculty-card">
+        <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" class="faculty-photo">
+        <p class="faculty-name">Prof. Zhen Li</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 05: Anti-Fibrosis & TCM Modernization -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">05</span>
+      <h2 class="direction-title" data-en="Anti-Fibrosis & TCM Modernization" data-zh="抗纤维化与中药现代化">Anti-Fibrosis & TCM Modernization</h2>
+    </div>
+    <p class="direction-description" data-en="Screening of targeted anti-fibrotic compounds from natural sources, elucidation of TCM compound mechanisms in treating complex diseases, and modernization of traditional medicine through evidence-based research." data-zh="从天然来源中筛选靶向抗纤维化化合物，阐明中药复方治疗复杂疾病的机制，并通过循证研究推动传统医学现代化。">Screening of targeted anti-fibrotic compounds from natural sources, elucidation of TCM compound mechanisms in treating complex diseases, and modernization of traditional medicine through evidence-based research.</p>
+    <div class="faculty-grid">
+      <a href="profile-shen.html" class="faculty-card">
+        <img src="assets/images/shen-placeholder.jpg" alt="Dr. Shen Na" class="faculty-photo">
+        <p class="faculty-name">Dr. Shen Na</p>
+        <p class="faculty-role" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-cui.html" class="faculty-card">
+        <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" class="faculty-photo">
+        <p class="faculty-name">Prof. Yulei Cui</p>
+        <p class="faculty-role" data-en="Associate Professor" data-zh="副教授">Associate Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 06: Reproductive Toxicology & Mitochondrial Medicine -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">06</span>
+      <h2 class="direction-title" data-en="Reproductive Toxicology & Mitochondrial Medicine" data-zh="生殖毒理学与线粒体医学">Reproductive Toxicology & Mitochondrial Medicine</h2>
+    </div>
+    <p class="direction-description" data-en='Mechanistic studies on how environmental pollutants (heavy metals, micro/nanoplastics, endocrine disruptors) disrupt the gut–gonadal–gamete axis, with a focus on mitochondrial dysfunction, oxidative stress, and pharmacological mitigation using targeted biogenic amines and amino acids (e.g., taurine, carnosine, glycine, betaine). We also develop nanotechnology-based cryoprotectant methods for gametes, as detailed in the recent book <a href="https://www.benthamscience.com/ebook_volume/4192" target="_blank" rel="noopener" class="book-inline-link">Nanotechnology and Reproductive Health</a>.' data-zh='研究环境污染物（重金属、微/纳米塑料、内分泌干扰物）如何破坏肠-性腺-配子轴的机制，重点关注线粒体功能障碍、氧化应激，以及使用靶向生物胺和氨基酸（如牛磺酸、肌肽、甘氨酸、甜菜碱）的药理学缓解策略。我们还开发基于纳米技术的配子冷冻保护方法，详见近期出版的<a href="https://www.benthamscience.com/ebook_volume/4192" target="_blank" rel="noopener" class="book-inline-link">《纳米技术与生殖健康》</a>一书。'>Mechanistic studies on how environmental pollutants (heavy metals, micro/nanoplastics, endocrine disruptors) disrupt the gut–gonadal–gamete axis, with a focus on mitochondrial dysfunction, oxidative stress, and pharmacological mitigation using targeted biogenic amines and amino acids (e.g., taurine, carnosine, glycine, betaine). We also develop nanotechnology-based cryoprotectant methods for gametes, as detailed in the recent book <a href="https://www.benthamscience.com/ebook_volume/4192" target="_blank" rel="noopener" class="book-inline-link">Nanotechnology and Reproductive Health</a>.</p>
+    <div class="faculty-grid">
+      <a href="profile-ommati.html" class="faculty-card">
+        <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" class="faculty-photo">
+        <p class="faculty-name">Prof. M. Mehdi Ommati</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Direction 07: Hepatorenal Toxicology, Fibrosis & Mitochondrial Medicine -->
+  <div class="direction">
+    <div class="direction-header">
+      <span class="direction-number">07</span>
+      <h2 class="direction-title" data-en="Hepatorenal Toxicology, Fibrosis & Mitochondrial Medicine" data-zh="肝肾毒理学、纤维化与线粒体医学">Hepatorenal Toxicology, Fibrosis & Mitochondrial Medicine</h2>
+    </div>
+    <p class="direction-description" data-en="Mechanistic studies on drug-induced liver/kidney injury (DILI/DIKI), cholestasis, cirrhosis, and cholemic nephropathy. We focus on mitochondrial dysfunction, oxidative stress, and organ fibrosis, developing pharmacological mitigation strategies using targeted biogenic amines (e.g., taurine, carnosine) and natural anti-fibrotic compounds." data-zh="药物性肝/肾损伤（DILI/DIKI）、胆汁淤积、肝硬化和胆红素肾病等机制研究。我们重点关注线粒体功能障碍、氧化应激和器官纤维化，开发使用靶向生物胺（如牛磺酸、肌肽）和天然抗纤维化化合物的药理学缓解策略。">Mechanistic studies on drug-induced liver/kidney injury (DILI/DIKI), cholestasis, cirrhosis, and cholemic nephropathy. We focus on mitochondrial dysfunction, oxidative stress, and organ fibrosis, developing pharmacological mitigation strategies using targeted biogenic amines (e.g., taurine, carnosine) and natural anti-fibrotic compounds.</p>
+    <div class="faculty-grid">
+      <a href="profile-ommati.html" class="faculty-card">
+        <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" class="faculty-photo">
+        <p class="faculty-name">Prof. M. Mehdi Ommati</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-shen.html" class="faculty-card">
+        <img src="assets/images/shen-placeholder.jpg" alt="Dr. Shen Na" class="faculty-photo">
+        <p class="faculty-name">Dr. Shen Na</p>
+        <p class="faculty-role" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-cui.html" class="faculty-card">
+        <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" class="faculty-photo">
+        <p class="faculty-name">Prof. Yulei Cui</p>
+        <p class="faculty-role" data-en="Associate Professor" data-zh="副教授">Associate Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+      <a href="profile-li.html" class="faculty-card">
+        <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" class="faculty-photo">
+        <p class="faculty-name">Prof. Zhen Li</p>
+        <p class="faculty-role" data-en="Professor" data-zh="教授">Professor</p>
+        <span class="faculty-link" data-en="View Profile →" data-zh="查看主页 →">View Profile →</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+(function(){
+  var lang='en';
+  var btn=document.getElementById('langToggle');
+  function setLang(n){
+    lang=n;
+    document.documentElement.lang=n==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){el.innerHTML=el.dataset[n];});
+    btn.textContent=n==='en'?'中文':'EN';
+  }
+  btn.addEventListener('click',function(){setLang(lang==='en'?'zh':'en');});
+})();
+</script>
+
+</body>
+</html>

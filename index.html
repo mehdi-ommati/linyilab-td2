@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071827">
+  <meta name="description" content="Laboratory of Targeted Drug Discovery and Delivery, School of Medicine, Linyi University, China.">
+  <title>Laboratory of Targeted Drug Discovery and Delivery | Linyi University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Impact Metrics Bar styling (lab-wide) -->
+  <style>
+    .impact-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#0b2435;border-top:1px solid rgba(102,209,200,.2);border-bottom:1px solid rgba(102,209,200,.2)}
+    .impact-bar .metric{padding:32px 20px;text-align:center;border-right:1px solid rgba(102,209,200,.15);transition:background .3s}
+    .impact-bar .metric:last-child{border-right:none}
+    .impact-bar .metric:hover{background:rgba(102,209,200,.05)}
+    .impact-bar .num{display:block;font:700 clamp(28px,3.5vw,42px) Manrope,sans-serif;color:#66d1c8;letter-spacing:-.02em;margin-bottom:8px}
+    .impact-bar .label{display:block;font-size:11px;letter-spacing:.15em;color:#a9c0cb;text-transform:uppercase;font-family:'DM Sans',sans-serif}
+    @media(max-width:768px){.impact-bar{grid-template-columns:repeat(2,1fr)}.impact-bar .metric:nth-child(2){border-right:none}.impact-bar .metric:nth-child(1),.impact-bar .metric:nth-child(2){border-bottom:1px solid rgba(102,209,200,.15)}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Laboratory home">
+      <span class="brand-mark">TD<span>²</span></span>
+      <span class="brand-copy"><strong>Targeted Drug Discovery</strong><small> & Delivery · Linyi University</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-en="About" data-zh="实验室简介">About</a>
+      <a href="#research" data-en="Research" data-zh="研究方向">Research</a>
+      <a href="#people" data-en="People" data-zh="团队成员">People</a>
+      <a href="#publications" data-en="Publications" data-zh="学术成果">Publications</a>
+      <a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">中文</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#about" data-en="About" data-zh="实验室简介">About</a>
+    <a href="#research" data-en="Research" data-zh="研究方向">Research</a>
+    <a href="#people" data-en="People" data-zh="团队成员">People</a>
+    <a href="#publications" data-en="Publications" data-zh="学术成果">Publications</a>
+    <a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a>
+  </nav>
+
+  <main id="main">
+    <section class="intro-hero" id="top">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-en="SCHOOL OF MEDICINE · LINYI UNIVERSITY · CHINA" data-zh="临沂大学 · 医学院 · 中国">SCHOOL OF MEDICINE · LINYI UNIVERSITY · CHINA</p>
+        <p class="hero-kicker" data-en="LABORATORY OF" data-zh="实验室">LABORATORY OF</p>
+        <h1 data-en="Targeted Drug<br>Discovery <em>&</em> Delivery" data-zh="靶向药物<br>发现与递送">Targeted Drug<br>Discovery <em>&</em> Delivery</h1>
+        <p class="hero-sub" data-en="From natural products to precision delivery — we discover therapeutic candidates, engineer nanoscale delivery systems, and decode how medicines and environmental exposures shape human health." data-zh="从天然产物到精准递送——我们发现治疗候选药物，构建纳米递送系统，并解析药物与环境暴露如何影响人类健康。">From natural products to precision delivery — we discover therapeutic candidates, engineer nanoscale delivery systems, and decode how medicines and environmental exposures shape human health.</p>
+        <a class="text-link" href="#cinematic" data-en="Enter our scientific world ↓" data-zh="进入我们的科学世界 ↓">Enter our scientific world ↓</a>
+      </div>
+      <!-- Live Lab Clock + Calendar (Beijing time) -->
+      <div class="lab-clock" id="labClock" aria-label="Current time and date at the laboratory">
+        <div class="clock-time"><span id="clockHH">--</span><span class="clock-sep">:</span><span id="clockMM">--</span><span class="clock-sep">:</span><span id="clockSS">--</span></div>
+        <div class="clock-date" id="clockDate">—</div>
+        <div class="clock-tz" id="clockTz">Beijing Time · UTC+8</div>
+        <div class="clock-cal">
+          <div class="cal-head" id="calHead">—</div>
+          <div class="cal-grid" id="calGrid"></div>
+        </div>
+      </div>
+      <div class="hero-footer"><span>靶向药物发现与递送实验室</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <!-- IMPACT METRICS BAR (lab-wide, collective facts) -->
+    <section class="impact-bar">
+     <div class="metric">
+  <span class="num">6</span>
+  <span class="label" data-en="Research Directions" data-zh="研究方向">Research Directions</span>
+</div>
+      <div class="metric">
+        <span class="num">27+</span>
+        <span class="label" data-en="Master's Students" data-zh="在读硕士">Master's Students</span>
+      </div>
+      <div class="metric">
+        <span class="num">4+</span>
+        <span class="label" data-en="Partner Countries" data-zh="合作国家">Partner Countries</span>
+      </div>
+      <div class="metric">
+  <span class="num">6</span>
+  <span class="label" data-en="Research Directions" data-zh="研究方向">Research Directions</span>
+</div>
+    </section>
+
+    <div id="cinematic" class="cinematic-sequence" aria-label="Cinematic laboratory introduction">
+      <section class="cinematic-scene" data-scene="0">
+        <div class="scene-sticky">
+          <video class="scene-video" muted playsinline preload="metadata" disablepictureinpicture poster="" aria-label="Cinematic visualization of the university laboratory building">
+            <source src="assets/video/scene-01-laboratory.mp4" type="video/mp4">
+          </video>
+          <div class="scene-vignette"></div><div class="scene-grain"></div>
+          <div class="scene-copy">
+            <span class="scene-index">01 / 03 — THE LABORATORY</span>
+            <h2 data-en="A place for<br><em>discovery.</em>" data-zh="探索科学<br><em>从这里开始。</em>">A place for<br><em>discovery.</em></h2>
+            <p data-en="School of Medicine · Linyi University" data-zh="临沂大学医学院">School of Medicine · Linyi University</p>
+          </div>
+          <span class="scroll-hint" data-en="SCROLL TO MOVE THROUGH THE FILM" data-zh="滚动浏览影片">SCROLL TO MOVE THROUGH THE FILM</span>
+        </div>
+      </section>
+      <section class="cinematic-scene" data-scene="1">
+        <div class="scene-sticky">
+          <video class="scene-video" muted playsinline preload="metadata" aria-label="Scientific visualization of nanoparticle drug delivery">
+            <source src="assets/video/scene-02-nanoparticle.mp4" type="video/mp4">
+          </video>
+          <div class="scene-vignette"></div><div class="scene-grain"></div>
+          <div class="scene-copy">
+            <span class="scene-index">02 / 03 — NANOPARTICLE DELIVERY</span>
+            <h2 data-en="Precision at<br><em>the nanoscale.</em>" data-zh="纳米尺度<br><em>精准递送。</em>">Precision at<br><em>the nanoscale.</em></h2>
+            <p data-en="Exploring targeted delivery systems and nanomedicine." data-zh="探索靶向递送系统与纳米医学。">Exploring targeted delivery systems and nanomedicine.</p>
+          </div>
+          <span class="scroll-hint" data-en="SCROLL TO MOVE THROUGH THE FILM" data-zh="滚动浏览影片">SCROLL TO MOVE THROUGH THE FILM</span>
+        </div>
+      </section>
+      <section class="cinematic-scene" data-scene="2">
+        <div class="scene-sticky">
+          <video class="scene-video" muted playsinline preload="metadata" aria-label="Scientific visualization of molecular discovery">
+            <source src="assets/video/scene-03-molecular-discovery.mp4" type="video/mp4">
+          </video>
+          <div class="scene-vignette"></div><div class="scene-grain"></div>
+          <div class="scene-copy">
+            <span class="scene-index">03 / 03 — MOLECULAR DISCOVERY</span>
+            <h2 data-en="Discover the<br><em>molecular world.</em>" data-zh="发现<br><em>分子世界。</em>">Discover the<br><em>molecular world.</em></h2>
+            <p data-en="From molecular understanding to therapeutic innovation." data-zh="从分子机制理解走向治疗创新。">From molecular understanding to therapeutic innovation.</p>
+          </div>
+          <span class="scroll-hint" data-en="CONTINUE TO EXPLORE THE LAB" data-zh="继续了解实验室">CONTINUE TO EXPLORE THE LAB</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="manifesto section-pad">
+      <p class="eyebrow" data-en="OUR SCIENTIFIC PURPOSE" data-zh="我们的科研使命">OUR SCIENTIFIC PURPOSE</p>
+      <h2 data-en="Discover. Develop.<br><em>Deliver.</em>" data-zh="发现 · 研发<br><em>精准递送。</em>">Discover. Develop.<br><em>Deliver.</em></h2>
+      <p data-en="We investigate scientific questions at the intersection of drug discovery, targeted delivery and molecular science. Our work is driven by curiosity, rigor and collaboration." data-zh="我们聚焦药物发现、靶向递送与分子科学交叉领域的科学问题，以求知、严谨和合作推动研究。">We investigate scientific questions at the intersection of drug discovery, targeted delivery and molecular science. Our work is driven by curiosity, rigor and collaboration.</p>
+    </section>
+
+    <section class="content-section section-pad" id="about">
+      <div class="section-heading"><p class="eyebrow">01 — ABOUT</p><h2 data-en="Science with<br><em>purpose.</em>" data-zh="以科学探索<br><em>推动创新。</em>">Science with<br><em>purpose.</em></h2></div>
+      <div class="section-body">
+        <p class="lead" data-en="The Laboratory of Targeted Drug Discovery and Delivery is based at the School of Medicine, Linyi University, China." data-zh="靶向药物发现与递送实验室位于中国临沂大学医学院。">The Laboratory of Targeted Drug Discovery and Delivery is based at the School of Medicine, Linyi University, China.</p>
+        <p data-en="Our laboratory brings together research interests in targeted drug discovery and delivery. This website will introduce our scientific directions, team, publications, projects and research capabilities." data-zh="实验室围绕靶向药物发现与递送开展研究。本网站将介绍我们的研究方向、团队、学术成果、科研项目及实验平台。">Our laboratory brings together research interests in targeted drug discovery and delivery. This website will introduce our scientific directions, team, publications, projects and research capabilities.</p>
+        <a class="text-link" href="research.html" data-en="Explore research directions ↗" data-zh="了解研究方向 ↗">Explore research directions ↗</a>
+      </div>
+    </section>
+
+    <section class="research-section section-pad" id="research">
+      <div class="section-heading"><p class="eyebrow">02 — RESEARCH</p><h2 data-en="Seven pillars that<br><em>drive our science.</em>" data-zh="七大支柱<br><em>驱动我们的科学。</em>">Seven pillars that<br><em>drive our science.</em></h2></div>
+      <div class="research-grid">
+  <article class="research-card">
+    <span>01</span>
+    <div class="card-symbol">🌿</div>
+    <h3 data-en="Natural Products & Medicinal Plant Science" data-zh="天然产物与药用植物科学">Natural Products & Medicinal Plant Science</h3>
+    <p data-en="Discovery and development of bioactive compounds from medicinal plants, including biosynthetic pathway elucidation and quality evaluation." data-zh="从药用植物中发现和开发生物活性化合物，包括生物合成途径解析和质量评价。">Discovery and development of bioactive compounds from medicinal plants, including biosynthetic pathway elucidation and quality evaluation.</p>
+  </article>
+  <article class="research-card">
+    <span>02</span>
+    <div class="card-symbol">🎯</div>
+    <h3 data-en="Targeted Drug Delivery & Theranostics" data-zh="靶向药物递送与诊疗一体化">Targeted Drug Delivery & Theranostics</h3>
+    <p data-en="Design of nanoscale delivery systems, polymeric nanoparticles, and lipid-based formulations for targeted tissue repair and sustained-release." data-zh="设计纳米级递送系统、聚合物纳米颗粒和脂质体制剂，用于靶向组织修复和缓释。">Design of nanoscale delivery systems, polymeric nanoparticles, and lipid-based formulations for targeted tissue repair and sustained-release.</p>
+  </article>
+  <article class="research-card">
+    <span>03</span>
+    <div class="card-symbol">💻</div>
+    <h3 data-en="Computational Biology & In Silico Discovery" data-zh="计算生物学与计算机辅助药物发现">Computational Biology & In Silico Discovery</h3>
+    <p data-en="Integration of molecular docking, network pharmacology, 3D-QSAR, and multi-omics analysis to accelerate drug discovery." data-zh="整合分子对接、网络药理学、3D-QSAR和多组学分析，以加速药物发现。">Integration of molecular docking, network pharmacology, 3D-QSAR, and multi-omics analysis to accelerate drug discovery.</p>
+  </article>
+  <article class="research-card">
+    <span>04</span>
+    <div class="card-symbol">🌍</div>
+    <h3 data-en="Toxicology & Environmental Health" data-zh="毒理学与环境健康">Toxicology & Environmental Health</h3>
+    <p data-en="Mechanistic studies on how environmental pollutants, heavy metals, and xenobiotics affect reproductive health and organ systems." data-zh="研究环境污染物、重金属和外源物如何影响生殖健康和器官系统的机制。">Mechanistic studies on how environmental pollutants, heavy metals, and xenobiotics affect reproductive health and organ systems.</p>
+  </article>
+  <article class="research-card">
+    <span>05</span>
+    <div class="card-symbol">🧪</div>
+    <h3 data-en="Anti-Fibrosis & TCM Modernization" data-zh="抗纤维化与中药现代化">Anti-Fibrosis & TCM Modernization</h3>
+    <p data-en="Screening of targeted anti-fibrotic compounds from natural sources and modernization of traditional medicine through evidence-based research." data-zh="从天然来源中筛选靶向抗纤维化化合物，并通过循证研究推动传统医学现代化。">Screening of targeted anti-fibrotic compounds from natural sources and modernization of traditional medicine through evidence-based research.</p>
+  </article>
+  <article class="research-card">
+    <span>06</span>
+    <div class="card-symbol">🧬</div>
+    <h3 data-en="Reproductive Toxicology & Mitochondrial Medicine" data-zh="生殖毒理学与线粒体医学">Reproductive Toxicology & Mitochondrial Medicine</h3>
+    <p data-en="Mechanistic studies on pollutant-induced reproductive injury and pharmacological mitigation using biogenic amines (e.g., taurine, carnosine)." data-zh="研究污染物诱导的生殖损伤机制，以及使用生物胺（如牛磺酸、肌肽）的药理学缓解策略。">Mechanistic studies on pollutant-induced reproductive injury and pharmacological mitigation using biogenic amines (e.g., taurine, carnosine).</p>
+  </article>
+</div>
+
+<p class="small-note" style="text-align:center; margin-top:30px;">
+  <a href="research.html" class="text-link" data-en="View all 7 research directions (incl. Hepatorenal Toxicology & Fibrosis) ↗" data-zh="查看全部 7 个研究方向（含肝肾毒理学与纤维化）↗">View all 7 research directions (incl. Hepatorenal Toxicology & Fibrosis) ↗</a>
+</p>
+      </div>
+      <p class="small-note" data-en="Research topics shown here are an initial website framework and should be confirmed by the laboratory before publication." data-zh="此处研究主题为网站初始框架，正式发布前须由实验室确认。">Research topics shown here are an initial website framework and should be confirmed by the laboratory before publication.</p>
+    </section>
+
+    <section class="people-section section-pad" id="people">
+      <div class="section-heading">
+        <p class="eyebrow">03 — PEOPLE</p>
+        <h2 data-en="Driven by people.<br><em>United by discovery.</em>" data-zh="汇聚人才<br><em>共同探索。</em>">Driven by people.<br><em>United by discovery.</em></h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 40px auto 0 auto;">
+
+        <!-- Prof. Huawei Xin -->
+        <div style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/xin-placeholder.jpg" alt="Prof. Huawei Xin" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Prof. Huawei Xin, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Head of Laboratory" data-zh="实验室负责人">Head of Laboratory</p>
+          <p style="color: #cccccc; font-size: 0.95rem; margin-bottom: 20px;" data-en="Targeted Drugs and Drug Delivery" data-zh="靶向药物与药物递送">Targeted Drugs and Drug Delivery</p>
+          <a href="profile-xin.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+
+        <!-- Prof. M. Mehdi Ommati -->
+        <div class="team-card" style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/ommati-photo.png" alt="Prof. M. Mehdi Ommati" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Prof. M. Mehdi Ommati, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Visiting Professor, Pharmaceutical Sciences Research Center, SUMS" data-zh="设拉子医科大学药物科学研究中心客座教授">Visiting Professor, Pharmaceutical Sciences Research Center, SUMS</p>
+          <p style="color: #cccccc; font-size: 0.9rem; margin-bottom: 20px; line-height: 1.4;" data-en="Toxicology, Endocrinology, Physiology, Xenobiotics-induced organ toxicity, Cell signaling" data-zh="毒理学、内分泌学、生理学、外源物诱导的器官毒性、细胞信号转导">Toxicology, Endocrinology, Physiology, Xenobiotics-induced organ toxicity, Cell signaling</p>
+          <a href="profile-ommati.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+
+        <!-- Prof. Zhen Li -->
+        <div style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Prof. Zhen Li, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Professor" data-zh="教授">Professor</p>
+          <p style="color: #cccccc; font-size: 0.95rem; margin-bottom: 20px;" data-en="Natural Product Pharmacology" data-zh="天然产物药理学">Natural Product Pharmacology</p>
+          <a href="profile-li.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+
+        <!-- Dr. Shen Na -->
+        <div style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/shen-placeholder.jpg" alt="Shen Na" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Dr. Shen Na, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+          <p style="color: #cccccc; font-size: 0.95rem; margin-bottom: 20px;" data-en="Cultivation of medicinal plants and R&D of natural products" data-zh="药用植物栽培与天然产物研发">Cultivation of medicinal plants and R&D of natural products</p>
+          <a href="profile-shen.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+
+        <!-- Prof. Yulei Cui -->
+        <div style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/cui-placeholder.jpg" alt="Prof. Yulei Cui" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Prof. Yulei Cui, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Associate Professor" data-zh="副教授">Associate Professor</p>
+          <p style="color: #cccccc; font-size: 0.95rem; margin-bottom: 20px;" data-en="Natural Medicinal Chemistry" data-zh="天然药物化学">Natural Medicinal Chemistry</p>
+          <a href="profile-cui.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+
+        <!-- Dr. Wenhua Jing -->
+        <div style="background: #1a1a1a; padding: 30px; border-radius: 12px; border: 1px solid #333; text-align: center;">
+          <img src="assets/images/wenhua-placeholder.jpg" alt="Dr. Wenhua Jing" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 3px solid #00d4ff;">
+          <h3 style="color: #ffffff; margin: 0;">Dr. Wenhua Jing, Ph.D.</h3>
+          <p style="color: #00d4ff; font-weight: bold; margin: 8px 0;" data-en="Lecturer" data-zh="讲师">Lecturer</p>
+          <p style="color: #cccccc; font-size: 0.95rem; margin-bottom: 20px;" data-en="Natural Medicinal Chemistry" data-zh="天然药物化学">Natural Medicinal Chemistry</p>
+          <a href="profile-jing.html" style="display: inline-block; padding: 10px 25px; background: #00d4ff; color: #000; text-decoration: none; border-radius: 25px; font-weight: bold;" data-en="View Full Profile" data-zh="查看个人主页">View Full Profile</a>
+        </div>
+      </div>
+
+      <!-- CURRENT MASTER'S STUDENTS SECTION -->
+      <div style="margin-top: 60px;">
+        <h3 style="color: #1a1a1a; font-size: 1.8rem; text-align: center; margin-bottom: 40px; font-weight: 700;" data-en="Current Master's Students" data-zh="在读硕士研究生">Current Master's Students</h3>
+
+        <!-- 2026 Cohort -->
+        <div style="margin-bottom: 40px;">
+          <h4 style="color: #00a8cc; font-size: 1.3rem; margin-bottom: 20px; border-bottom: 2px solid #00a8cc; padding-bottom: 10px; font-weight: 600;" data-en="Class of 2026" data-zh="2026级">Class of 2026</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;">
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Yuhao Sheng</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Zhaowei Ren</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Dunxin Zhang</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Jiahe Fan</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Xuan Shi</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Juntong Liu</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Didi Guo</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Jinglan Zhou</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Wenqian Li</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Cheng Wang</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Jinjiao Hu</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Jia Gu</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Chen Li</div>
+          </div>
+        </div>
+
+        <!-- 2025 Cohort -->
+        <div style="margin-bottom: 40px;">
+          <h4 style="color: #00a8cc; font-size: 1.3rem; margin-bottom: 20px; border-bottom: 2px solid #00a8cc; padding-bottom: 10px; font-weight: 600;" data-en="Class of 2025" data-zh="2025级">Class of 2025</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;">
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Nima Rezaei Nesban Partovi</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Yao Min</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Wenqing Wang</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Yaying Cui</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Zeeshan Murtaza Khan</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Jiani Ren</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Ru Gao</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Loua Nyankoye Molouman</div>
+          </div>
+        </div>
+
+        <!-- 2024 Cohort -->
+        <div style="margin-bottom: 40px;">
+          <h4 style="color: #00a8cc; font-size: 1.3rem; margin-bottom: 20px; border-bottom: 2px solid #00a8cc; padding-bottom: 10px; font-weight: 600;" data-en="Class of 2024" data-zh="2024级">Class of 2024</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px;">
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Xuan Luo</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Xinru Qiao</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Wenli Lv</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Yuanyuan Zhang</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Xinyang Su</div>
+            <div style="color: #1a1a1a; font-size: 1rem; font-weight: 600;">Chao Zhang</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="content-section section-pad" id="publications">
+      <div class="section-heading"><p class="eyebrow">04 — PUBLICATIONS</p><h2 data-en="Research in the<br><em>scholarly record.</em>" data-zh="学术成果<br><em>记录与分享。</em>">Research in the<br><em>scholarly record.</em></h2></div>
+      <div class="section-body"><p class="lead" data-en="Explore peer-reviewed articles, reviews and other research outputs from our team." data-zh="了解团队发表的同行评审论文、综述及其他科研成果。">Explore peer-reviewed articles, reviews and other research outputs from our team.</p><p data-en="A searchable publication catalogue with DOI links, authors, journals and publication years will be added in a later stage." data-zh="后续将建立可检索的成果目录，包含 DOI、作者、期刊及发表年份。">A searchable publication catalogue with DOI links, authors, journals and publication years will be added in a later stage.</p><a href="publications.html" style="display: inline-block; padding: 15px 30px; background-color: #00d4ff; color: #000000; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 1rem; margin-top: 20px; transition: all 0.3s ease;">
+    Explore Our Publications ↗
+</a></div>
+    </section>
+
+    <section class="research-section section-pad" id="projects">
+      <div class="section-heading"><p class="eyebrow">05 — PROJECTS & FACILITIES</p><h2 data-en="From ideas to<br><em>research capability.</em>" data-zh="从科学构想到<br><em>科研能力。</em>">From ideas to<br><em>research capability.</em></h2></div>
+      <div class="research-grid two">
+        <article class="research-card"><span>05A</span><div class="card-symbol">↗</div><h3 data-en="Research Projects" data-zh="科研项目">Research Projects</h3><p data-en="Selected funded projects, collaborative studies and ongoing research initiatives." data-zh="展示获资助项目、合作研究及在研课题。">Selected funded projects, collaborative studies and ongoing research initiatives.</p></article>
+        <a class="research-card" href="facilities.html" style="display:block; text-decoration:none; color:inherit; cursor:pointer;"><span>05B</span><div class="card-symbol">⌘</div><h3 data-en="Facilities & Equipment" data-zh="实验平台与设备">Facilities & Equipment</h3><p data-en="An introduction to laboratory facilities, instrumentation and research capabilities. Explore our virtual 3D lab." data-zh="介绍实验室设施、仪器设备及科研能力，欢迎参观我们的虚拟3D实验室。">An introduction to laboratory facilities, instrumentation and research capabilities. Explore our virtual 3D lab.</p></a>
+        <a class="research-card" href="news.html" style="display:block; text-decoration:none; color:inherit; cursor:pointer;">
+          <span>05C</span>
+          <div class="card-symbol">📰</div>
+          <h3 data-en="News & Resources" data-zh="新闻动态与学术资源">News & Resources</h3>
+          <p data-en="Curated links to the latest news, top journals, and professional organizations in pharmacology, toxicology, and drug delivery." data-zh="精选药理学、毒理学与药物递送领域的最新新闻、顶级期刊与专业组织链接。">Curated links to the latest news, top journals, and professional organizations in pharmacology, toxicology, and drug delivery.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="section-heading"><p class="eyebrow">06 — CONTACT & COLLABORATION</p><h2 data-en="Let's make<br><em>connections.</em>" data-zh="携手合作<br><em>共创未来。</em>">Let's make<br><em>connections.</em></h2><p class="contact-intro" data-en="We welcome academic exchange, research collaboration and inquiries from prospective students and partners." data-zh="欢迎学术交流、科研合作，以及来自 prospective 学生和合作伙伴的咨询。">We welcome academic exchange, research collaboration and inquiries from prospective students and partners.</p></div>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <p class="eyebrow" data-en="PRIMARY ACADEMIC CONTACT" data-zh="主要学术联系人">PRIMARY ACADEMIC CONTACT</p>
+          <h3>Prof. Dr. Mohammad Mehdi Ommati</h3>
+          <p class="role" data-en="" data-zh="特聘副教授（A类人才）"></p>
+          <p>School of Medicine, Linyi University</p>
+          <a href="mailto:mehdi_ommati@lyu.edu.cn">mehdi_ommati@lyu.edu.cn ↗</a>
+          <a href="mailto:mehdi_ommati@outlook.com">mehdi_ommati@outlook.com ↗</a>
+          <a href="tel:+8617835712993">+86 178 3571 2993</a>
+          <p class="address">School of Medicine, Linyi University,<br>Linyi, Shandong, China</p>
+        </div>
+        <form class="inquiry-form" id="inquiryForm">
+          <p class="eyebrow" data-en="SEND AN INQUIRY" data-zh="发送咨询">SEND AN INQUIRY</p>
+          <label><span data-en="Your name" data-zh="姓名">Your name</span><input name="name" autocomplete="name" required></label>
+          <label><span data-en="Your email" data-zh="电子邮箱">Your email</span><input name="email" type="email" autocomplete="email" required></label>
+          <label><span data-en="Institution (optional)" data-zh="单位（选填）">Institution (optional)</span><input name="institution"></label>
+          <label><span data-en="Inquiry type" data-zh="咨询类型">Inquiry type</span><select name="type"><option>Research collaboration</option><option>Academic inquiry</option><option>Graduate study</option><option>Other</option></select></label>
+          <label><span data-en="Message" data-zh="留言">Message</span><textarea name="message" rows="4" required></textarea></label>
+          <button class="submit-button" type="submit"><span data-en="Prepare email" data-zh="创建邮件">Prepare email</span><b>↗</b></button>
+          <p class="form-note" data-en="Your email application will open with the inquiry prepared. Nothing is sent automatically by this website." data-zh="网站将打开您的邮件应用并预填咨询内容；网站不会自动发送邮件。">Your email application will open with the inquiry prepared. Nothing is sent automatically by this website.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark">TD<span>²</span></span>
+        <span class="brand-copy"><strong>Targeted Drug Discovery</strong><small> & Delivery · Linyi University</small></span>
+      </a>
+      <p>靶向药物发现与递送实验室</p>
+    </div>
+    
+    <div class="footer-right">
+            <!-- Lab Visits counter (real global count, Abacus API) -->
+      <div class="visit-pill" aria-label="Website visit counter">
+        <span class="visit-ico">👁</span>
+        <span class="visit-num" id="visitTotal">—</span>
+        <span class="visit-lbl" data-en="visits" data-zh="次访问">visits</span>
+        <span class="visit-sep">·</span>
+        <span class="visit-today" id="visitToday">—</span>
+        <span class="visit-lbl" data-en="today" data-zh="今日">today</span>
+      </div>
+      <span>School of Medicine · Linyi University · China</span>
+      <a href="#top">BACK TO TOP ↑</a>
+      <small>© <span id="year"></span> Laboratory of Targeted Drug Discovery and Delivery</small>
+      
+      <div style="margin-top: 12px; text-align: right; font-size: 9px; line-height: 1.6; color: #6f8997;">
+        Designed & Developed by <strong style="color: #a9bdc7;">Prof. Dr. Mohammad Mehdi Ommati</strong><br>
+        All rights reserved. Unauthorized reproduction or distribution is prohibited.<br>
+        <span style="opacity: 0.7;">设计与开发：Mohammad Mehdi Ommati 教授 · 版权所有，未经授权禁止复制或传播</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+/* ===== Lab Visits counter via Abacus (free, no backend, real global counts) ===== */
+(function(){
+  var KEY = "td2-linyi-lab-2026";                // unique key for your site
+  var totalEl = document.getElementById("visitTotal");
+  var todayEl = document.getElementById("visitToday");
+  if(!totalEl) return;
+  var today = new Date().toISOString().slice(0,10); // YYYY-MM-DD
+  // 1) increment total once per page load
+  fetch("https://abacus.jasoncameron.dev/hit/"+KEY).catch(function(){});
+  // 2) read total
+  fetch("https://abacus.jasoncameron.dev/value/"+KEY)
+    .then(function(r){return r.text();})
+    .then(function(n){ totalEl.textContent = Number(n).toLocaleString(); })
+    .catch(function(){ totalEl.textContent = "—"; });
+  // 3) daily counter (separate key per date)
+  fetch("https://abacus.jasoncameron.dev/hit/"+KEY+"-"+today).catch(function(){});
+  fetch("https://abacus.jasoncameron.dev/value/"+KEY+"-"+today)
+    .then(function(r){return r.text();})
+    .then(function(n){ todayEl.textContent = Number(n).toLocaleString(); })
+    .catch(function(){ todayEl.textContent = "—"; });
+})();
+</script>
+  <script>
+  (function(){
+    var TZ='Asia/Shanghai';
+    function el(id){return document.getElementById(id);}
+    var h=el('clockHH'),m=el('clockMM'),s=el('clockSS'),dateEl=el('clockDate'),tzEl=el('clockTz'),calHead=el('calHead'),calGrid=el('calGrid');
+    if(!h)return;
+    var hdrEn=['S','M','T','W','T','F','S'],hdrZh=['日','一','二','三','四','五','六'];
+    function lang(){return document.documentElement.lang==='zh-CN'?'zh':'en';}
+    function bj(){var p=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}).formatToParts(new Date());var g={};p.forEach(function(x){g[x.type]=x.value;});return g;}
+    function renderTime(g){h.textContent=g.hour;m.textContent=g.minute;s.textContent=g.second;}
+    function renderDate(){var l=lang(),d=new Date();
+      var wd=new Intl.DateTimeFormat(l==='zh'?'zh-CN':'en-US',{timeZone:TZ,weekday:'long'}).format(d);
+      var dt=new Intl.DateTimeFormat(l==='zh'?'zh-CN':'en-US',{timeZone:TZ,year:'numeric',month:'long',day:'numeric'}).format(d);
+      dateEl.textContent=l==='zh'?wd+' · '+dt:wd+', '+dt;
+      tzEl.textContent=l==='zh'?'北京时间 · UTC+8':'Beijing Time · UTC+8';}
+    function renderCal(){var l=lang(),g=bj(),y=+g.year,mo=+g.month,day=+g.day;
+      calHead.textContent=new Intl.DateTimeFormat(l==='zh'?'zh-CN':'en-US',{timeZone:TZ,month:'long',year:'numeric'}).format(new Date(Date.UTC(y,mo-1,15)));
+      calGrid.innerHTML='';
+      var first=new Date(Date.UTC(y,mo-1,1)).getUTCDay(),dim=new Date(Date.UTC(y,mo,0)).getUTCDate();
+      (l==='zh'?hdrZh:hdrEn).forEach(function(w){var c=document.createElement('div');c.className='cal-dow';c.textContent=w;calGrid.appendChild(c);});
+      for(var i=0;i<first;i++){var e=document.createElement('div');e.className='cal-cell empty';calGrid.appendChild(e);}
+      for(var d=1;d<=dim;d++){var c=document.createElement('div');c.className='cal-cell'+(d===day?' today':'');c.textContent=d;calGrid.appendChild(c);}}
+    var lastKey='';
+    function tick(){var g=bj();renderTime(g);var key=g.year+g.month+g.day;if(key!==lastKey){lastKey=key;renderDate();renderCal();}}
+    tick();setInterval(tick,1000);
+    new MutationObserver(function(){renderDate();renderCal();}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  })();
+  </script>
+</body>
+</html>

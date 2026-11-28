@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilities & Equipment | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background:#071018; color:#e0e0e0; line-height:1.6; }
+
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:rgba(10,15,22,.8); backdrop-filter:blur(10px); border-bottom:1px solid #1d2b3a; position:sticky; top:0; z-index:50; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+
+  /* ===== HERO ===== */
+  .hero { padding:70px 20px 40px; text-align:center; position:relative; overflow:hidden; }
+  .hero::before, .hero::after { content:''; position:absolute; border-radius:50%; filter:blur(90px); opacity:.35; }
+  .hero::before { width:420px; height:420px; background:#00d4ff; top:-180px; left:-120px; }
+  .hero::after { width:380px; height:380px; background:#7b5cff; bottom:-200px; right:-100px; }
+  .hero h1 { font-size:2.6rem; color:#fff; margin:0 0 10px; position:relative; }
+  .hero p { color:#9fb3c8; max-width:680px; margin:0 auto; position:relative; }
+
+  /* ===== FILTERS ===== */
+  .filters { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:10px 20px 30px; }
+  .chip { padding:8px 18px; border-radius:20px; border:1px solid #2a3b4d; background:rgba(255,255,255,.04); color:#9fb3c8; cursor:pointer; font-size:.9rem; transition:.25s; }
+  .chip:hover { color:#00d4ff; border-color:#00d4ff; }
+  .chip.active { background:#00d4ff; color:#000; border-color:#00d4ff; font-weight:bold; }
+
+  /* ===== 3D GLASS LAB ===== */
+  .lab { max-width:1200px; margin:0 auto; padding:20px; perspective:1400px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:22px; transform-style:preserve-3d; }
+  .eq { background:linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:24px 20px; text-align:center; cursor:pointer; transform-style:preserve-3d; transition:transform .35s ease, box-shadow .35s ease, border-color .35s; backdrop-filter:blur(8px); position:relative; }
+  .eq:hover { transform:translateY(-8px) rotateX(6deg) scale(1.03); box-shadow:0 22px 45px rgba(0,212,255,.18); border-color:#00d4ff; }
+  .eq .icon { font-size:2.2rem; display:block; margin-bottom:12px; filter:drop-shadow(0 0 10px rgba(0,212,255,.5)); }
+  .eq h3 { color:#fff; font-size:1.02rem; margin:0 0 6px; }
+  .eq .model { color:#00d4ff; font-size:.82rem; font-weight:bold; letter-spacing:.5px; }
+  .eq .cat { position:absolute; top:10px; right:12px; font-size:.68rem; color:#5b7186; }
+
+  /* ===== MODAL ===== */
+  .overlay { position:fixed; inset:0; background:rgba(3,8,14,.72); backdrop-filter:blur(6px); display:none; align-items:center; justify-content:center; z-index:100; padding:20px; }
+  .overlay.open { display:flex; }
+  .panel { background:linear-gradient(150deg, rgba(20,32,46,.95), rgba(10,16,24,.95)); border:1px solid rgba(0,212,255,.35); border-radius:20px; max-width:620px; width:100%; padding:34px; position:relative; box-shadow:0 30px 80px rgba(0,0,0,.6); animation:pop .3s ease; }
+  @keyframes pop { from { transform:scale(.92) translateY(20px); opacity:0; } to { transform:scale(1); opacity:1; } }
+  .panel .icon { font-size:2.6rem; }
+  .panel h2 { color:#fff; margin:8px 0 2px; font-size:1.5rem; }
+  .panel .model { color:#00d4ff; font-weight:bold; margin-bottom:16px; }
+  .panel .section { margin-top:16px; }
+  .panel .section h4 { color:#00d4ff; font-size:.85rem; text-transform:uppercase; letter-spacing:1px; margin:0 0 6px; }
+  .panel .section p { color:#c8d6e2; margin:0; font-size:.98rem; }
+  .panel .close { position:absolute; top:14px; right:18px; background:none; border:none; color:#5b7186; font-size:1.6rem; cursor:pointer; }
+  .panel .close:hover { color:#00d4ff; }
+  .panel .photo { width:100%; border-radius:12px; margin-top:16px; border:1px solid #2a3b4d; }
+
+  footer { text-align:center; padding:36px; border-top:1px solid #1d2b3a; color:#5b7186; margin-top:60px; }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  <button class="lang-toggle" id="langToggle" type="button">中文</button>
+</nav>
+
+<header class="hero" style="position:relative; padding:0; height:400px; overflow:hidden;">
+  <img src="assets/images/lab-building.png" alt="Linyi University Laboratory Building" 
+       style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; object-position:center; z-index:1;">
+  <div style="position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(180deg, rgba(7,16,24,0.3) 0%, rgba(7,16,24,0.7) 100%); z-index:2;"></div>
+  <div style="position:relative; z-index:3; padding:80px 20px 40px; text-align:center; max-width:900px; margin:0 auto;">
+    <h1 style="font-size:3rem; color:#fff; margin:0 0 15px; text-shadow:0 2px 10px rgba(0,0,0,0.5);" 
+        data-en="Facilities & Equipment" data-zh="实验平台与设备">Facilities & Equipment</h1>
+    <p style="color:#e0e0e0; font-size:1.1rem; text-shadow:0 1px 5px rgba(0,0,0,0.5);" 
+       data-en="Explore our virtual laboratory at Linyi University. Click any instrument to view its details, or hover over a card to see the 3D effect." 
+       data-zh="欢迎参观临沂大学虚拟实验室。点击任意仪器查看详情，或将鼠标悬停在卡片上体验 3D 效果。">
+      Explore our virtual laboratory at Linyi University. Click any instrument to view its details, or hover over a card to see the 3D effect.
+    </p>
+  </div>
+</header>
+
+<div class="filters" id="filters"></div>
+<main class="lab"><div class="grid" id="grid"></div></main>
+
+<div class="overlay" id="overlay">
+  <div class="panel" id="panel">
+    <button class="close" id="closeBtn" aria-label="Close">×</button>
+    <div id="panelBody"></div>
+  </div>
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+const LAB_EQUIPMENT = [
+  { id:"ns4210", cat:"chromatography", icon:"🧪", nameEn:"Preparative HPLC System", nameZh:"实验室级制备液相色谱系统", model:"Hanbon NS4210", fnEn:"Dual-pump gradient elution with UV detection; separation, purification and collection of target compounds from complex mixtures (natural products, fermentation broths, synthetic drugs, impurities); gram-scale preparative purification and process development.", fnZh:"双泵梯度洗脱+紫外检测；用于复杂混合物中目标化合物的分离、纯化与收集，适用于天然产物、发酵产物、合成药物及杂质等样品的克级制备纯化与工艺开发。", img:"ns4210.jpg" },
+  { id:"u3000-vwd", cat:"chromatography", icon:"🧪", nameEn:"HPLC — Variable Wavelength Detector", nameZh:"高效液相色谱仪（变波长检测器）", model:"Thermo Dionex UltiMate 3000 (VWD)", fnEn:"Separation, identification and quantification of target compounds in liquid samples; routine analysis of drug components, food additives, environmental pollutants and small molecules in biological samples.", fnZh:"用于液体样品中目标化合物的分离、定性与定量分析，常用于药物成分、食品添加剂、环境污染物及生物样品中小分子物质的检测。", img:"u3000-vwd.jpg" },
+  { id:"u3000-dad", cat:"chromatography", icon:"🧪", nameEn:"HPLC — Diode Array Detector", nameZh:"高效液相色谱仪（二极管阵列检测器）", model:"Thermo Dionex UltiMate 3000 (DAD)", fnEn:"Multi-wavelength UV detection for peak-purity assessment, spectral identification and method development in drug and natural-product analysis.", fnZh:"多波长紫外检测，可用于峰纯度评估、光谱鉴别与方法开发，适用于药物与天然产物分析。", img:"u3000-dad.jpg" },
+  { id:"uv5800", cat:"chromatography", icon:"🌈", nameEn:"UV-Vis Spectrophotometer", nameZh:"紫外可见分光光度计", model:"UV5800 (190–1100 nm)", fnEn:"Absorbance/transmittance measurement in UV–visible range per Beer–Lambert law for qualitative, quantitative and purity evaluation; a universal instrument for chemistry, biology, microbiology, pharmacy and environmental labs.", fnZh:"依据比尔-朗伯定律检测样品在紫外-可见光区的吸光度/透射率，用于定性、定量与纯度评价，是化学、生物、微生物、药学、环境实验室通用基础仪器。", img:"uv5800.jpg" },
+
+  { id:"xpn100", cat:"centrifuge", icon:"🌀", nameEn:"Ultracentrifuge", nameZh:"超速离心机", model:"Beckman Optima XPN-100", fnEn:"High-speed differential and density-gradient separation of biomacromolecules, organelles, viruses and protein complexes; used for protein purification, nucleic-acid extraction, subcellular fractionation and nanoparticle preparation.", fnZh:"适用于生物大分子、细胞器、病毒、蛋白复合物等样品的高速差速与密度梯度离心分离；广泛用于蛋白纯化、核酸提取、亚细胞组分分离、纳米颗粒制备等研究。", img:"xpn100.jpg" },
+  { id:"x30", cat:"centrifuge", icon:"🌀", nameEn:"Benchtop Centrifuge", nameZh:"台式离心机", model:"Beckman Coulter Allegra X-30", fnEn:"Solid-liquid separation, precipitation and clarification of routine biological samples with interchangeable rotors of multiple capacities.", fnZh:"依靠离心力实现样品固液分离、沉淀收集，适用于菌体沉淀、上清分离、样品浓缩等常规离心操作，可满足多种容量转子需求。", img:"x30.jpg" },
+  { id:"ct15re", cat:"centrifuge", icon:"❄️", nameEn:"Refrigerated Micro-Centrifuge", nameZh:"台式高速冷冻微量离心机", model:"CT15RE", fnEn:"High-speed refrigerated micro-centrifugation for plasmid prep, PCR-product pelleting, protein/nucleic-acid purification; cooling protects easily degradable RNA and proteins.", fnZh:"用于质粒提取、PCR产物沉淀、蛋白样品制备、核酸纯化、酶反应体系离心、菌体沉淀；低温离心适合易降解的RNA、蛋白样品。", img:"ct15re.jpg" },
+  { id:"micro21", cat:"centrifuge", icon:"🌀", nameEn:"Micro-Centrifuge", nameZh:"台式微量离心机", model:"Thermo Legend Micro 21", fnEn:"Rapid micro-volume spins for plasmid extraction, PCR pelleting, protein prep, nucleic-acid purification and wall-liquid collection (non-refrigerated).", fnZh:"用于质粒提取、PCR产物沉淀、蛋白样品制备、核酸纯化、菌体收集、管壁液体短离收集（无制冷，长时间处理易降解样品需注意控温）。", img:"micro21.jpg" },
+
+  { id:"bcj250", cat:"cellculture", icon:"🧫", nameEn:"CO₂ Cell Culture Incubator", nameZh:"二氧化碳细胞培养箱", model:"BIOPOCH BC-J250 (gas-jacketed, IR)", fnEn:"Precise control of temperature, CO₂ and humidity for long-term passage of tumor cells, stem cells and in-vitro models; drug-sensitivity, proliferation and apoptosis assays.", fnZh:"为细胞、组织提供稳定可控的培养环境，精准调控温度、CO₂浓度与湿度；常用于肿瘤细胞、干细胞及各类体外细胞模型长期传代培养、药物敏感性试验、细胞增殖与凋亡实验。", img:"bcj250.jpg" },
+  { id:"mql621r", cat:"cellculture", icon:"🔄", nameEn:"Shaking Incubator (Double Door)", nameZh:"立式振荡培养箱（双门）", model:"MINQUAN MQL-621R", fnEn:"Temperature-controlled orbital shaking (10–300 rpm) for microbial flask culture, ensuring uniform oxygen supply and homogeneous growth; strain scale-up and seed preparation before fermentation.", fnZh:"用于微生物摇瓶液体培养，在设定温度下对培养液进行恒温振荡，使菌体与培养基充分接触、溶氧均匀；转速10–300 rpm，适用于细菌、放线菌等菌种的扩大培养及摇瓶发酵前的种子液制备。", img:"mql621r.jpg" },
+  { id:"mql61r", cat:"cellculture", icon:"🔄", nameEn:"Shaking Incubator (Single Door)", nameZh:"立式振荡培养箱（单门）", model:"MINQUAN MQL-61R", fnEn:"Constant-temperature shaking culture for small-batch strain activation, seed preparation and flask fermentation.", fnZh:"控温条件下恒定振荡混匀，保证溶氧与菌体生长均一；适用于实验室小批量菌种活化、种子液制备及摇瓶发酵培养。", img:"mql61r.jpg" },
+  { id:"ts100b", cat:"cellculture", icon:"🔄", nameEn:"Benchtop Thermostatic Shaker", nameZh:"台式恒温摇床", model:"LIANGYOU TS-100B", fnEn:"Temperature-controlled, timed orbital mixing of flasks, tubes and micro-volume samples; enzymatic reactions and small-scale cultures.", fnZh:"用于三角瓶、试管及微量样品的恒温振荡混匀与孵育；控温定时、振荡平稳，适用于酶促反应、菌种小量培养及样品温和混匀等实验。", img:"ts100b.jpg" },
+  { id:"dnp9082", cat:"cellculture", icon:"🌡️", nameEn:"Electric Constant-Temperature Incubator", nameZh:"电热恒温培养箱", model:"DNP-9082", fnEn:"Stable precise heating for routine microbial strain culture, plate activation and antimicrobial assays.", fnZh:"精准控温，温度稳定，常用于普通微生物菌株培养、平板活化、抑菌实验，是微生物与药学实验室基础恒温设备。", img:"dnp9082.jpg" },
+  { id:"ghp9050", cat:"cellculture", icon:"🌡️", nameEn:"Water-Jacketed Incubator", nameZh:"隔水式培养箱", model:"GHP-9050", fnEn:"Water-jacket heat transfer for uniform, stable temperature; microbial culture, seed germination and sample incubation.", fnZh:"采用水套传热，温度均匀稳定，适用于微生物培养、种子发芽及样品恒温孵育，广泛用于微生物、药学科研实验室。", img:"ghp9050.jpg" },
+  { id:"dwhl678", cat:"cellculture", icon:"🧊", nameEn:"Ultra-Low Temperature Freezer", nameZh:"超低温冷冻储存箱", model:"MELIMANG DW-HL678 (−86 °C)", fnEn:"−86 °C long-term storage of strains, protein samples, enzyme solutions, nucleic acids and reference standards, preserving biological activity.", fnZh:"提供−86℃超低温储存环境，用于菌种、蛋白样品、酶液、核酸、标准品等生物样本的长期低温保存，维持样品生物活性。", img:"dwhl678.jpg" },
+
+  { id:"eporator", cat:"molecular", icon:"⚡", nameEn:"Electroporator", nameZh:"电转仪", model:"Eppendorf Eporator", fnEn:"Reversible electric-field pores deliver exogenous nucleic acids into bacteria/yeast; plasmid transformation, gene knockout and heterologous expression of NRPS gene clusters; stores two parameter sets.", fnZh:"利用瞬时电场使细胞膜产生可逆微孔，介导外源核酸导入微生物细胞，适用于细菌、酵母的电转化实验，广泛用于质粒导入、基因敲除、NRPS基因簇异源表达等分子生物学操作。", img:"eporator.jpg" },
+  { id:"repurea", cat:"molecular", icon:"🧬", nameEn:"Thermal Cycler", nameZh:"基因扩增仪", model:"RePure-A", fnEn:"Precise temperature cycling for in-vitro DNA amplification with gradient mode for primer/condition optimization; gene cloning, strain identification, NRPS-cluster amplification, mutation verification.", fnZh:"通过精准的温度循环控制，完成DNA片段的体外扩增，可设置梯度温度用于引物、反应条件的优化，常用于基因克隆、菌种鉴定、NRPS基因簇扩增、突变验证等分子实验。", img:"repurea.jpg" },
+  { id:"nexus", cat:"molecular", icon:"🧬", nameEn:"Gradient PCR Thermocycler", nameZh:"梯度PCR仪", model:"Eppendorf Mastercycler nexus gradient (flexlid)", fnEn:"Gradient temperature control with multiple annealing conditions per run and flexlid; target-gene amplification, overlap-extension PCR, site-directed mutagenesis and template preparation.", fnZh:"具备梯度温控功能，单次可设置多组退火条件，温控精度高、稳定性好，用于目的基因扩增、重叠延伸PCR、定点突变、转录模板制备等分子实验。", img:"nexus.jpg" },
+  { id:"dycp31dn", cat:"molecular", icon:"🔬", nameEn:"Nucleic Acid Electrophoresis Tank", nameZh:"核酸电泳槽", model:"DYCP-31DN", fnEn:"Integrated agarose-gel electrophoresis tank with electrode protection for nucleic-fragment detection and PCR verification.", fnZh:"用于琼脂糖核酸电泳，槽体一体化设计，电极防护，用于核酸片段检测、PCR鉴定等分子实验。", img:"dycp31dn.jpg" },
+  { id:"dyy5d", cat:"molecular", icon:"🔬", nameEn:"Complete Electrophoresis System", nameZh:"电泳成套设备", model:"Beijing Liuyi DYY-5D", fnEn:"Tri-mode power supply + vertical protein tank + wet transfer chamber; constant voltage/current/power for SDS-PAGE separation and wet blotting for Western-blot workflows.", fnZh:"包含三恒电泳电源、垂直蛋白电泳槽与湿式转印槽，电源支持恒压、恒流、恒功率输出，可实现蛋白样品的SDS-PAGE分离以及凝胶上蛋白质向膜的湿转，广泛应用于蛋白免疫印迹（WB）相关实验。", img:"dyy5d.jpg" },
+  { id:"hoodii", cat:"molecular", icon:"📸", nameEn:"Gel Imaging System", nameZh:"凝胶成像系统", model:"Universal Hood II", fnEn:"Nucleic-acid imaging (agarose gels, UV), chemiluminescent Western blot, fluorescence and stained-gel imaging; band quantification with Image Lab software.", fnZh:"用于核酸成像（琼脂糖凝胶DNA/RNA电泳，紫外激发观察核酸条带，PCR/酶切产物鉴定）、化学发光蛋白成像（WB）、荧光成像、考马斯亮蓝/银染胶成像；配套Image Lab软件进行条带灰度定量与相对表达量计算。", img:"hoodii.jpg" },
+  { id:"hbscanz", cat:"molecular", icon:"📊", nameEn:"Full-Wavelength Microplate Reader", nameZh:"全波长酶标分析仪", model:"HBS-ScanZ", fnEn:"UV–visible absorbance scanning and quantification of microplate samples; ELISA, nucleic-acid/protein concentration, cell-viability, enzyme-activity and microbial-growth assays.", fnZh:"用于对微孔板样品进行全波长吸光度扫描和定量分析，可在紫外至可见光范围内选择或扫描检测波长；常用于ELISA检测、核酸和蛋白浓度测定、细胞活性分析、酶活性检测及微生物生长监测。", img:"hbscanz.jpg" },
+  { id:"zf7", cat:"molecular", icon:"💡", nameEn:"Triple-Wavelength UV Analyzer", nameZh:"暗箱式三用紫外分析仪", model:"ZF-7", fnEn:"Observation of fluorescence under short-wave UV, long-wave UV and visible light; DNA/RNA gel visualization, protein/nucleic-acid detection and TLC/paper-chromatography spot inspection in a light-shielded dark box.", fnZh:"用于在短波紫外、长波紫外及可见光条件下观察和分析样品荧光信号，常用于DNA/RNA电泳凝胶观察、蛋白及核酸检测，以及薄层或纸层分析斑点检测；暗箱结构可减少环境光干扰并降低紫外线暴露。", img:"zf7.jpg" },
+
+  { id:"re52c", cat:"prep", icon:"♻️", nameEn:"Rotary Evaporator", nameZh:"旋转蒸发仪", model:"RE-52C", fnEn:"Rapid concentration and organic-solvent recovery under reduced pressure; herbal-extract concentration and natural-product pre-treatment.", fnZh:"可在减压条件下对样品快速浓缩、回收有机溶剂；广泛用于中药提取液浓缩、天然产物前处理等实验。", img:"re52c.jpg" },
+  { id:"r1020", cat:"prep", icon:"♻️", nameEn:"Large Rotary Evaporator", nameZh:"大型旋转蒸发仪", model:"R1020", fnEn:"High-capacity reduced-pressure concentration and solvent recovery for larger batch preparations.", fnZh:"大容量减压浓缩与有机溶剂回收，适用于较大批量的提取液浓缩与前处理。", img:"r1020.jpg" },
+  { id:"drhhw", cat:"prep", icon:"🔥", nameEn:"Heating Reflux Apparatus", nameZh:"加热回流装置", model:"DRHHW series", fnEn:"Water-bath heating with circulating condenser for reflux extraction of active herbal components and constant-temperature reflux reactions.", fnZh:"通过水浴加热搭配循环冷凝，实现样品回流提取；适用于中药有效成分回流萃取、样品恒温回流反应等实验，适配天然产物提取、含量测定前处理工作。", img:"drhhw.jpg" },
+  { id:"jy92", cat:"prep", icon:"🔊", nameEn:"Ultrasonic Cell Disruptor", nameZh:"超声波细胞粉碎机", model:"Ningbo Xinzhi JY92-IIN", fnEn:"Ultrasonic cavitation for cell/tissue disruption; bacterial lysis, protein release, nucleic-acid extraction and homogenization/emulsification.", fnZh:"利用超声波的空化效应破碎细胞、组织，可用于菌体裂解、蛋白释放、核酸提取、样品均质乳化等，广泛应用于微生物、分子生物学、生化样品前处理实验。", img:"jy92.jpg" },
+  { id:"pls30d", cat:"prep", icon:"🔊", nameEn:"Ultrasonic Cleaner", nameZh:"数显超声波清洗机", model:"PL-S30D", fnEn:"Adjustable temperature/timer ultrasonic bath for sample extraction and dissolution assistance in natural-product and sample pre-treatment work.", fnZh:"可用于实验室样品超声提取、超声助溶等；温控定时可调，适配天然产物、实验样品前处理工作。", img:"pls30d.jpg" },
+  { id:"slkr3000", cat:"prep", icon:"↔️", nameEn:"Digital Rocker", nameZh:"数显翘板摇床", model:"SCILOGEX SLK-R3000-S", fnEn:"Gentle ~7° tilting wave motion for gel staining/destaining, washing, hybridization, immunoprecipitation and blotting; can operate inside incubators and cold rooms.", fnZh:"采用翘板式倾斜振荡方式，倾斜角度约7°，可产生柔和波状振荡；适用于电泳凝胶染色与脱色、样品洗涤、分子杂交、免疫沉淀、蛋白质印迹等实验，也可置于培养箱、低温箱内使用。", img:"slkr3000.jpg" },
+  { id:"xhc", cat:"prep", icon:"🌀", nameEn:"Vortex Mixer", nameZh:"旋涡混合器", model:"Changzhou Yuexin XH-C", fnEn:"High-speed vortex mixing of liquids in microtubes and vials; reagent mixing, sample resuspension and reaction setup.", fnZh:"通过高速涡旋振荡快速混匀离心管、样品瓶内的液体样品，用于试剂混合、样品复溶、反应体系混匀，是生化、微生物实验常用的样品混匀设备。", img:"xhc.jpg" },
+  { id:"hh100", cat:"prep", icon:"🌡️", nameEn:"Heated Thermomixer", nameZh:"加热型恒温混匀仪", model:"Youning HH-100", fnEn:"Temperature-controlled incubation with shaking of microtube samples for enzymatic reactions and assays.", fnZh:"可对微量离心管样品进行控温孵育、振荡混匀，用于酶促反应、样品孵育等生化实验。", img:"hh100.jpg" },
+  { id:"mth100", cat:"prep", icon:"🌡️", nameEn:"Thermomixer", nameZh:"恒温混匀仪", model:"MTH-100", fnEn:"Constant-temperature incubation and oscillation of microtube samples for biochemical reactions.", fnZh:"可对微量离心管样品进行控温孵育、振荡混匀，用于酶促反应、样品孵育等生化实验。", img:"mth100.jpg" },
+  { id:"hb120s", cat:"prep", icon:"🧲", nameEn:"Dry Bath Heater", nameZh:"金属浴加热器", model:"SCILOGEX HB120-S", fnEn:"LED digital dry bath with interchangeable blocks and precise timed heating for molecular-biology and clinical sample incubation.", fnZh:"LED数显金属浴，具备精准控温和定时功能，可快速更换多种加热模块，适用于分子生物学、临床医学等领域的样本恒温孵育和反应。", img:"hb120s.jpg" },
+  { id:"dk8d", cat:"prep", icon:"🛁", nameEn:"Constant-Temperature Water Bath", nameZh:"数显恒温水浴锅", model:"NUOJI DK-8D", fnEn:"Independent per-hole digital temperature control, stainless-steel construction, far-infrared heating with magnetic stirring; distillation, drying, concentration and reagent warming.", fnZh:"具备每孔独立数显控温功能，采用进口不锈钢材质，耐高温耐腐蚀；远红外加热技术和磁力搅拌设计使温度均匀、波动小、热平衡快，适用于蒸馏、干燥、浓缩及温渍化学药品等。", img:"dk8d.jpg" },
+
+  { id:"fa1204n", cat:"general", icon:"⚖️", nameEn:"Analytical Balance", nameZh:"电子分析天平", model:"FA1204N", fnEn:"High-precision weighing of solid reagents and reference standards for reagent preparation and calibration curves.", fnZh:"用于固体试剂、标准品的高精度称量，可精确称取微量样品，满足试剂配制、标准曲线样品称量等定量实验的称重需求。", img:"fa1204n.jpg" },
+  { id:"gwb2b", cat:"general", icon:"💧", nameEn:"Ultrapure Water System", nameZh:"超纯水仪", model:"Beijing Purkinje GWB-2B", fnEn:"RO + ion-exchange purification removing ions, impurities and microbes; supplies water for HPLC, reagent preparation and biochemical reactions.", fnZh:"采用反渗透+离子交换纯化工艺，制备实验用超纯水，去除水中离子、杂质、微生物等，可为液相色谱、试剂配制、生化反应等实验提供符合要求的纯水。", img:"gwb2b.jpg" },
+  { id:"yxqlb75", cat:"general", icon:"♨️", nameEn:"Vertical Autoclave", nameZh:"立式压力蒸汽灭菌器", model:"BIOPOCH YXQ-LB-75SII", fnEn:"Pressurized saturated-steam sterilization of dressings, glassware and solutions/media for pharmaceutical, research and agricultural units.", fnZh:"利用压力饱和蒸汽对产品进行迅速而可靠的消毒灭菌，适用于制药、科研、农业等单位，对敷料、玻璃器皿、溶液培养基等进行消毒灭菌。", img:"yxqlb75.jpg" },
+  { id:"101a1", cat:"general", icon:"🔥", nameEn:"Blast Drying Oven", nameZh:"电热鼓风干燥箱", model:"101A-1", fnEn:"Constant-temperature forced-air drying of herbs, samples and glassware; meets pre-treatment needs of natural-product experiments.", fnZh:"用于药材烘干、样品恒温干燥，可设置恒温，鼓风循环使受热均匀；适用于中药材干燥、供试品除水、玻璃器皿烘干，满足天然药物前处理实验需求。", img:"101a1.jpg" }
+];
+
+const CATS = {
+  all:            { en:"All", zh:"全部", icon:"🏛️" },
+  chromatography: { en:"Chromatography", zh:"色谱分析", icon:"🧪" },
+  centrifuge:     { en:"Centrifugation", zh:"离心技术", icon:"🌀" },
+  cellculture:    { en:"Cell Culture", zh:"细胞培养", icon:"🧫" },
+  molecular:      { en:"Molecular Biology", zh:"分子生物学", icon:"🧬" },
+  prep:           { en:"Sample Preparation", zh:"样品前处理", icon:"⚗️" },
+  general:        { en:"General Lab", zh:"通用设备", icon:"⚖️" }
+};
+
+let lang = "en", activeCat = "all";
+
+function renderFilters(){
+  const f = document.getElementById("filters");
+  f.innerHTML = Object.keys(CATS).map(k =>
+    `<button class="chip ${k===activeCat?"active":""}" data-cat="${k}">${CATS[k].icon} ${CATS[k][lang]}</button>`
+  ).join("");
+}
+function renderGrid(){
+  const g = document.getElementById("grid");
+  const list = LAB_EQUIPMENT.filter(e => activeCat==="all" || e.cat===activeCat);
+  g.innerHTML = list.map(e =>
+    `<div class="eq" data-id="${e.id}">
+       <span class="cat">${CATS[e.cat][lang]}</span>
+       <span class="icon">${e.icon}</span>
+       <h3>${e[lang==="en"?"nameEn":"nameZh"]}</h3>
+       <div class="model">${e.model}</div>
+     </div>`).join("");
+}
+function openPanel(id){
+  const e = LAB_EQUIPMENT.find(x => x.id===id);
+  if(!e) return;
+  const b = document.getElementById("panelBody");
+  b.innerHTML = `
+    <span class="icon">${e.icon}</span>
+    <h2>${e[lang==="en"?"nameEn":"nameZh"]}</h2>
+    <div class="model">${e.model} · ${CATS[e.cat][lang]}</div>
+    <div class="section"><h4>${lang==="en"?"Function":"功能用途"}</h4><p>${e[lang==="en"?"fnEn":"fnZh"]}</p></div>
+    ${e.img ? `<img class="photo" src="assets/images/${e.img}" alt="${e.nameEn}">` : ""}
+  `;
+  document.getElementById("overlay").classList.add("open");
+}
+function closePanel(){ document.getElementById("overlay").classList.remove("open"); }
+
+document.getElementById("filters").addEventListener("click", ev => {
+  const c = ev.target.closest(".chip"); if(!c) return;
+  activeCat = c.dataset.cat; renderFilters(); renderGrid();
+});
+document.getElementById("grid").addEventListener("click", ev => {
+  const card = ev.target.closest(".eq"); if(card) openPanel(card.dataset.id);
+});
+document.getElementById("closeBtn").addEventListener("click", closePanel);
+document.getElementById("overlay").addEventListener("click", ev => { if(ev.target.id==="overlay") closePanel(); });
+document.addEventListener("keydown", ev => { if(ev.key==="Escape") closePanel(); });
+
+document.getElementById("langToggle").addEventListener("click", function(){
+  lang = lang==="en" ? "zh" : "en";
+  document.documentElement.lang = lang==="zh" ? "zh-CN" : "en";
+  document.querySelectorAll("[data-en][data-zh]").forEach(el => el.innerHTML = el.dataset[lang]);
+  this.textContent = lang==="en" ? "中文" : "EN";
+  renderFilters(); renderGrid();
+});
+
+renderFilters(); renderGrid();
+</script>
+</body>
+</html>

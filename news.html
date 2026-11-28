@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News & Resources | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* ===== Newspaper Fantasy Theme ===== */
+  body { 
+    margin: 0; 
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #e8e0d0;
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E"),
+      linear-gradient(135deg, #f4f1ea 0%, #ebe7dc 50%, #f4f1ea 100%);
+    color: #2a2a2a; 
+    line-height: 1.6; 
+  }
+
+  .profile-nav { 
+    padding: 20px 40px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background: #1a1a1a; 
+    border-bottom: 2px solid #00d4ff; 
+    position: sticky; 
+    top: 0; 
+    z-index: 50; 
+    font-family: 'Segoe UI', sans-serif;
+  }
+  .back-btn { 
+    color: #00d4ff; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 1.05rem; 
+  }
+  .back-btn:hover { text-decoration: underline; }
+
+  /* Hero - Newspaper Masthead */
+  .hero { 
+    padding: 70px 40px 40px; 
+    text-align: center; 
+    background: linear-gradient(180deg, #e8e4d9 0%, #f4f1ea 100%);
+    border-bottom: 3px double #2a2a2a;
+  }
+  .hero h1 { 
+    font-family: 'Georgia', serif;
+    font-size: 3.5rem; 
+    color: #1a1a1a; 
+    margin: 0 0 15px; 
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 20px;
+    display: inline-block;
+  }
+  .hero p { 
+    font-family: 'Georgia', serif;
+    color: #4a4a4a; 
+    max-width: 750px; 
+    margin: 0 auto;
+    font-style: italic;
+    font-size: 1.15rem;
+  }
+  .hero-date {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 15px;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    letter-spacing: 0.05em;
+  }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+  
+  .category { margin-bottom: 60px; }
+  .category-title { 
+    font-family: 'Georgia', serif;
+    font-size: 1.8rem; 
+    color: #1a1a1a; 
+    border-left: 5px solid #00d4ff; 
+    border-bottom: 1px solid #d0cdc4;
+    padding: 10px 0 10px 15px; 
+    margin-bottom: 30px;
+    font-weight: bold;
+  }
+  
+  .news-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 24px; 
+  }
+  
+  /* Newspaper Clipping Cards */
+  .news-card { 
+    background: #ffffff; 
+    padding: 26px; 
+    border-radius: 4px;
+    border: 1px solid #d0cdc4; 
+    text-decoration: none; 
+    color: inherit; 
+    transition: all 0.3s ease; 
+    display: flex; 
+    flex-direction: column;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.08);
+    position: relative;
+  }
+  .news-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #00d4ff, transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .news-card:hover { 
+    transform: translateY(-6px) rotate(-1.5deg);
+    box-shadow: 4px 6px 20px rgba(0,0,0,0.15);
+    border-color: #00d4ff;
+  }
+  .news-card:hover::before {
+    opacity: 1;
+  }
+  .news-card .icon { 
+    font-size: 2.2rem; 
+    margin-bottom: 12px; 
+  }
+  .news-card h3 { 
+    font-family: 'Georgia', serif;
+    color: #1a1a1a; 
+    margin: 0 0 10px; 
+    font-size: 1.15rem;
+    font-weight: bold;
+  }
+  .news-card p { 
+    color: #555; 
+    font-size: 0.95rem; 
+    margin: 0; 
+    flex: 1;
+    line-height: 1.6;
+  }
+  .news-card .tag { 
+    display: inline-block; 
+    margin-top: 14px; 
+    font-size: 0.8rem; 
+    color: #00d4ff; 
+    letter-spacing: 0.05em;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+  }
+  .news-card .tag::after { content: ' ↗'; }
+
+  footer { 
+    text-align: center; 
+    padding: 36px; 
+    border-top: 2px solid #2a2a2a; 
+    color: #4a4a4a; 
+    margin-top: 50px;
+    background: #e8e4d9;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .category-title { font-size: 1.4rem; }
+    .news-card:hover { transform: translateY(-4px); }
+  }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  <span style="color:#888;" data-en="School of Medicine · Linyi University" data-zh="临沂大学 · 医学院">School of Medicine · Linyi University</span>
+</nav>
+
+<header class="hero">
+  <h1 data-en="News & Resources" data-zh="新闻动态与学术资源">News & Resources</h1>
+  <p data-en="Curated links to the latest news, top journals, and professional organizations in pharmacology, toxicology, drug delivery, and nanomedicine." data-zh="精选药理学、毒理学、药物递送与纳米医学领域的最新新闻、顶级期刊与专业组织链接。">Curated links to the latest news, top journals, and professional organizations in pharmacology, toxicology, drug delivery, and nanomedicine.</p>
+  <p class="hero-date">Vol. 1 · November 2026</p>
+</header>
+
+<div class="container">
+
+  <!-- Category 1: News Websites -->
+  <div class="category">
+    <h2 class="category-title" data-en="📰 Latest News" data-zh="📰 最新新闻">📰 Latest News</h2>
+    <div class="news-grid">
+      <a class="news-card" href="https://www.sciencedaily.com/news/health_medicine/pharmacology/" target="_blank" rel="noopener">
+        <span class="icon">🧪</span>
+        <h3>ScienceDaily — Pharmacology</h3>
+        <p data-en="Daily updates on pharmacology, drug discovery, and toxicology research." data-zh="药理学、药物发现与毒理学研究的每日更新。">Daily updates on pharmacology, drug discovery, and toxicology research.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.nature.com/news" target="_blank" rel="noopener">
+        <span class="icon">🌐</span>
+        <h3>Nature News</h3>
+        <p data-en="Breaking scientific news from the world's leading multidisciplinary journal." data-zh="来自世界领先多学科期刊的最新科学新闻。">Breaking scientific news from the world's leading multidisciplinary journal.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.fiercepharma.com/" target="_blank" rel="noopener">
+        <span class="icon">💊</span>
+        <h3>FiercePharma</h3>
+        <p data-en="Industry news on pharmaceuticals, drug approvals, and biotech innovation." data-zh="制药行业、药物审批与生物技术创新的新闻。">Industry news on pharmaceuticals, drug approvals, and biotech innovation.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.biopharmadive.com/" target="_blank" rel="noopener">
+        <span class="icon">📊</span>
+        <h3>BioPharma Dive</h3>
+        <p data-en="In-depth coverage of biopharma business, R&D, and regulatory news." data-zh="生物制药业务、研发与监管新闻的深度报道。">In-depth coverage of biopharma business, R&D, and regulatory news.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.sciencenews.org/topic/health" target="_blank" rel="noopener">
+        <span class="icon">🔬</span>
+        <h3>Science News — Health</h3>
+        <p data-en="Accessible science journalism on health, medicine, and biology." data-zh="通俗易懂的健康、医学与生物学科学新闻。">Accessible science journalism on health, medicine, and biology.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Category 2: Top Journals -->
+  <div class="category">
+    <h2 class="category-title" data-en="📚 Top Journals" data-zh="📚 顶级期刊">📚 Top Journals</h2>
+    <div class="news-grid">
+      <a class="news-card" href="https://www.nature.com/nrd/" target="_blank" rel="noopener">
+        <span class="icon">📖</span>
+        <h3>Nature Reviews Drug Discovery</h3>
+        <p data-en="The leading review journal for drug discovery and development." data-zh="药物发现与开发领域的领先综述期刊。">The leading review journal for drug discovery and development.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+      <a class="news-card" href="https://www.journals.elsevier.com/journal-of-controlled-release" target="_blank" rel="noopener">
+        <span class="icon">🎯</span>
+        <h3>Journal of Controlled Release</h3>
+        <p data-en="Premier journal for drug delivery and controlled release research." data-zh="药物递送与控制释放研究的首要期刊。">Premier journal for drug delivery and controlled release research.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+      <a class="news-card" href="https://www.journals.elsevier.com/advanced-drug-delivery-reviews" target="_blank" rel="noopener">
+        <span class="icon">📦</span>
+        <h3>Advanced Drug Delivery Reviews</h3>
+        <p data-en="Comprehensive reviews on drug delivery systems and nanomedicine." data-zh="药物递送系统与纳米医学的综合综述。">Comprehensive reviews on drug delivery systems and nanomedicine.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+      <a class="news-card" href="https://www.journals.elsevier.com/toxicology-letters" target="_blank" rel="noopener">
+        <span class="icon">⚗️</span>
+        <h3>Toxicology Letters</h3>
+        <p data-en="Rapid publication of short communications in toxicology." data-zh="毒理学领域快速发表的短篇通讯。">Rapid publication of short communications in toxicology.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+      <a class="news-card" href="https://pubs.acs.org/journal/jafcau" target="_blank" rel="noopener">
+        <span class="icon">🌾</span>
+        <h3>Journal of Agricultural and Food Chemistry</h3>
+        <p data-en="Chemistry of agricultural products, food, and environmental toxicants." data-zh="农产品、食品与环境毒物的化学研究。">Chemistry of agricultural products, food, and environmental toxicants.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+      <a class="news-card" href="https://www.journals.elsevier.com/chemosphere" target="_blank" rel="noopener">
+        <span class="icon">🌍</span>
+        <h3>Chemosphere</h3>
+        <p data-en="Environmental chemistry, toxicology, and ecotoxicology." data-zh="环境化学、毒理学与生态毒理学。">Environmental chemistry, toxicology, and ecotoxicology.</p>
+        <span class="tag" data-en="Visit journal" data-zh="访问期刊">Visit journal</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Category 3: Professional Organizations -->
+  <div class="category">
+    <h2 class="category-title" data-en="🏛️ Professional Organizations" data-zh="🏛️ 专业组织">🏛️ Professional Organizations</h2>
+    <div class="news-grid">
+      <a class="news-card" href="https://www.toxicology.org/" target="_blank" rel="noopener">
+        <span class="icon">🛡️</span>
+        <h3>Society of Toxicology (SOT)</h3>
+        <p data-en="The world's largest professional organization for toxicologists." data-zh="全球最大的毒理学专业组织。">The world's largest professional organization for toxicologists.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.aaps.org/" target="_blank" rel="noopener">
+        <span class="icon">💉</span>
+        <h3>American Association of Pharmaceutical Scientists</h3>
+        <p data-en="Leading organization for pharmaceutical sciences professionals." data-zh="药学科学专业人士的领先组织。">Leading organization for pharmaceutical sciences professionals.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.acs.org/" target="_blank" rel="noopener">
+        <span class="icon">⚛️</span>
+        <h3>American Chemical Society (ACS)</h3>
+        <p data-en="The world's largest scientific society, covering chemistry and related fields." data-zh="全球最大的科学学会，涵盖化学及相关领域。">The world's largest scientific society, covering chemistry and related fields.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+      <a class="news-card" href="https://www.issx.org/" target="_blank" rel="noopener">
+        <span class="icon">🧬</span>
+        <h3>ISSX — International Society for the Study of Xenobiotics</h3>
+        <p data-en="Global society focused on drug metabolism and toxicology." data-zh="专注于药物代谢与毒理学的国际学会。">Global society focused on drug metabolism and toxicology.</p>
+        <span class="tag" data-en="Visit site" data-zh="访问网站">Visit site</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Category 4: Databases & Tools -->
+  <div class="category">
+    <h2 class="category-title" data-en="🔍 Databases & Tools" data-zh="🔍 数据库与工具">🔍 Databases & Tools</h2>
+    <div class="news-grid">
+      <a class="news-card" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">
+        <span class="icon">📑</span>
+        <h3>PubMed</h3>
+        <p data-en="The most comprehensive database of biomedical literature." data-zh="最全面的生物医学文献数据库。">The most comprehensive database of biomedical literature.</p>
+        <span class="tag" data-en="Search PubMed" data-zh="搜索 PubMed">Search PubMed</span>
+      </a>
+      <a class="news-card" href="https://clinicaltrials.gov/" target="_blank" rel="noopener">
+        <span class="icon">🏥</span>
+        <h3>ClinicalTrials.gov</h3>
+        <p data-en="Registry of clinical studies worldwide." data-zh="全球临床试验注册库。">Registry of clinical studies worldwide.</p>
+        <span class="tag" data-en="Search trials" data-zh="搜索试验">Search trials</span>
+      </a>
+      <a class="news-card" href="https://www.drugbank.ca/" target="_blank" rel="noopener">
+        <span class="icon">💊</span>
+        <h3>DrugBank</h3>
+        <p data-en="Comprehensive drug and drug target database." data-zh="全面的药物与药物靶点数据库。">Comprehensive drug and drug target database.</p>
+        <span class="tag" data-en="Explore DrugBank" data-zh="浏览 DrugBank">Explore DrugBank</span>
+      </a>
+      <a class="news-card" href="https://www.uniprot.org/" target="_blank" rel="noopener">
+        <span class="icon">🧫</span>
+        <h3>UniProt</h3>
+        <p data-en="Universal protein resource for sequence and functional information." data-zh="蛋白质序列与功能信息的通用资源。">Universal protein resource for sequence and functional information.</p>
+        <span class="tag" data-en="Search proteins" data-zh="搜索蛋白质">Search proteins</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<!-- Floating Language Toggle Button -->
+<script>
+(function(){
+  var lang='en';
+  var btn=document.createElement('button');
+  btn.textContent='中文';
+  btn.style.cssText='position:fixed;bottom:20px;right:20px;background:#00d4ff;color:#000;border:none;border-radius:20px;padding:8px 18px;font-weight:bold;cursor:pointer;z-index:100;font-family:Segoe UI,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,0.2);transition:all 0.3s;';
+  btn.onmouseover=function(){btn.style.background='#fff';btn.style.color='#00d4ff';};
+  btn.onmouseout=function(){btn.style.background='#00d4ff';btn.style.color='#000';};
+  btn.onclick=function(){
+    lang=lang==='en'?'zh':'en';
+    document.documentElement.lang=lang==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){el.innerHTML=el.dataset[lang];});
+    btn.textContent=lang==='en'?'中文':'EN';
+  };
+  document.body.appendChild(btn);
+})();
+</script>
+
+</body>
+</html>

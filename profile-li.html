@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prof. Zhen Li | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background-color:#0a0a0a; color:#e0e0e0; line-height:1.6; }
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; }
+  .nav-left { display:flex; align-items:center; gap:20px; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; font-size:1.05rem; }
+  .back-btn:hover { text-decoration:underline; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; font-size:0.9rem; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+  .profile-hero { background-image:linear-gradient(rgba(0,0,0,0.75),rgba(10,10,10,1)),url('assets/images/zhen-bg.jpg'); background-size:cover; background-position:center; padding:80px 40px; display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+  .hero-avatar { width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #00d4ff; box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+  .hero-text { max-width:820px; }
+  .hero-text h1 { font-size:2.8rem; margin:0 0 10px 0; color:#fff; }
+  .hero-text h2 { font-size:1.3rem; margin:0 0 18px 0; color:#00d4ff; font-weight:500; }
+  .hero-text p { font-size:1.05rem; color:#ccc; max-width:720px; }
+  .container { max-width:1100px; margin:0 auto; padding:60px 20px; }
+  .section-title { font-size:1.9rem; color:#fff; border-bottom:2px solid #00d4ff; padding-bottom:10px; margin-bottom:28px; display:inline-block; }
+  .text-block { font-size:1.02rem; color:#d0d0d0; margin-bottom:36px; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:26px; margin-bottom:46px; }
+  .card { background:#151515; padding:24px; border-radius:12px; border:1px solid #333; }
+  .card h3 { color:#00d4ff; margin-top:0; font-size:1.15rem; }
+  .card ul { padding-left:20px; color:#d0d0d0; margin:0; }
+  .card li { margin-bottom:9px; }
+  .pub-item { background:#111; padding:18px 20px; border-left:4px solid #00d4ff; margin-bottom:14px; border-radius:0 8px 8px 0; color:#d0d0d0; }
+  .pub-item strong { color:#fff; }
+  .pub-item em { color:#aaa; }
+  .timeline-item { border-left:2px solid #333; padding:0 0 22px 22px; position:relative; }
+  .timeline-item::before { content:''; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%; background:#00d4ff; }
+  .timeline-item .year { color:#00d4ff; font-weight:bold; font-size:0.95rem; }
+  .timeline-item .place { color:#fff; font-weight:600; }
+  .timeline-item .desc { color:#bbb; font-size:0.95rem; }
+  .academic-links a { display:inline-block; margin:0 18px 12px 0; color:#00d4ff; text-decoration:none; font-weight:bold; }
+  .academic-links a:hover { text-decoration:underline; }
+  footer { text-align:center; padding:36px; border-top:1px solid #333; color:#666; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <div class="nav-left">
+    <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  </div>
+  <div class="nav-left">
+    <span style="color:#888;" data-en="School of Medicine · Linyi University" data-zh="临沂大学 · 医学院">School of Medicine · Linyi University</span>
+    <button class="lang-toggle" id="langToggle" type="button">中文</button>
+  </div>
+</nav>
+
+<header class="profile-hero">
+  <img src="assets/images/zhen-placeholder.jpg" alt="Prof. Zhen Li" class="hero-avatar">
+  <div class="hero-text">
+    <h1>Prof. Zhen Li, Ph.D.</h1>
+    <h2 data-en="Professor · Shandong Province Distinguished Educator · Yimeng Scholar" data-zh="教授 · 山东省教学名师 · 沂蒙学者">Professor · Shandong Province Distinguished Educator · Yimeng Scholar</h2>
+    <p data-en="A senior professor specializing in the active substance basis and mechanisms of natural products, novel drug formulation development, and preclinical pharmacology &amp; toxicology evaluation. Principal or co-investigator of 15 funded projects including the National Natural Science Foundation of China (NSFC), and holder of 12 authorized invention patents." data-zh="资深教授，主要从事天然产物活性物质基础及作用机制、药物新制剂开发、药物临床前药理学与毒理学评价研究。主持或参与国家自然科学基金等 15 项科研项目，授权发明专利 12 项。">A senior professor specializing in the active substance basis and mechanisms of natural products, novel drug formulation development, and preclinical pharmacology &amp; toxicology evaluation. Principal or co-investigator of 15 funded projects including the National Natural Science Foundation of China (NSFC), and holder of 12 authorized invention patents.</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title" data-en="Basic Information" data-zh="基本信息">Basic Information</h2>
+  <div class="text-block">
+    <div class="timeline-item"><span class="year" data-en="Born" data-zh="出生">Born</span> — <span class="place" data-en="February 1971" data-zh="1971 年 2 月">February 1971</span></div>
+    <div class="timeline-item"><span class="year" data-en="Degree" data-zh="学位">Degree</span> — <span class="place" data-en="Ph.D." data-zh="博士">Ph.D.</span></div>
+    <div class="timeline-item"><span class="year" data-en="Position" data-zh="职务">Position</span> — <span class="place" data-en="Professor, School of Medicine, Linyi University" data-zh="临沂大学医学院教授">Professor, School of Medicine, Linyi University</span></div>
+    <div class="timeline-item"><span class="year" data-en="Honors" data-zh="荣誉称号">Honors</span> — <span class="place" data-en="Shandong Province Distinguished Educator; Yimeng Scholar" data-zh="山东省教学名师；沂蒙学者">Shandong Province Distinguished Educator; Yimeng Scholar</span></div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Interests" data-zh="研究方向">Research Interests</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🌿 Natural Products" data-zh="🌿 天然产物">🌿 Natural Products</h3>
+      <p data-en="Active substance basis and mechanisms of action of natural products." data-zh="天然产物活性物质基础及作用机制。">Active substance basis and mechanisms of action of natural products.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="💊 Novel Formulations" data-zh="💊 新制剂开发">💊 Novel Formulations</h3>
+      <p data-en="Development of new drug formulations and sustained-release dosage forms." data-zh="药物新制剂开发。">Development of new drug formulations and sustained-release dosage forms.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🧪 Preclinical Evaluation" data-zh="🧪 临床前评价">🧪 Preclinical Evaluation</h3>
+      <p data-en="Preclinical pharmacology and toxicology evaluation of drug candidates." data-zh="药物临床前药理学与毒理学评价。">Preclinical pharmacology and toxicology evaluation of drug candidates.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Projects" data-zh="科研项目">Research Projects</h2>
+  <div class="text-block">
+    <p data-en="Led or participated in 15 research and teaching projects, including:" data-zh="主持或参与 15 项科研与教改项目，包括：">Led or participated in 15 research and teaching projects, including:</p>
+    <ul style="padding-left:20px; color:#d0d0d0;">
+      <li data-en="National Natural Science Foundation of China (NSFC)" data-zh="国家自然科学基金">National Natural Science Foundation of China (NSFC)</li>
+      <li data-en="Shandong Province Key Science &amp; Technology Program" data-zh="山东省科技攻关项目">Shandong Province Key Science &amp; Technology Program</li>
+      <li data-en="Shandong Province Key R&amp;D Program" data-zh="山东省重点研发计划">Shandong Province Key R&amp;D Program</li>
+      <li data-en="Shandong Province Natural Science Foundation" data-zh="山东省自然科学基金">Shandong Province Natural Science Foundation</li>
+      <li data-en="Shandong Province Key Teaching Reform Project for Undergraduate Universities" data-zh="山东省本科高校教学改革研究重点项目">Shandong Province Key Teaching Reform Project for Undergraduate Universities</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title" data-en="Awards &amp; Honors" data-zh="获奖情况">Awards &amp; Honors</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🏆 Teaching Awards" data-zh="🏆 教学奖励">🏆 Teaching Awards</h3>
+      <ul>
+        <li data-en="Second Prize, Shandong Provincial Teaching Achievement Award (PI, ×2)" data-zh="山东省教学成果二等奖 2 项（主持）">Second Prize, Shandong Provincial Teaching Achievement Award (PI, ×2)</li>
+        <li data-en="First Prize &amp; Second Prize, Shandong Provincial Teaching Achievement Award (participant)" data-zh="山东省教学成果一等奖、二等奖各 1 项（参与）">First Prize &amp; Second Prize, Shandong Provincial Teaching Achievement Award (participant)</li>
+        <li data-en="Excellent Case, 1st National Pharmacy Professional Degree Education Reform" data-zh="首届全国药学专业学位教育改革优秀案例 1 项">Excellent Case, 1st National Pharmacy Professional Degree Education Reform</li>
+        <li data-en="Shandong Graduate Professional Degree Case Library Construction Project" data-zh="山东省研究生专业学位案例库建设项目 1 项">Shandong Graduate Professional Degree Case Library Construction Project</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="🎓 Courses &amp; Science Awards" data-zh="🎓 课程与科技奖励">🎓 Courses &amp; Science Awards</h3>
+      <ul>
+        <li data-en="Shandong Province First-class Undergraduate Course" data-zh="山东省一流本科课程 1 门">Shandong Province First-class Undergraduate Course</li>
+        <li data-en="Shandong Province Smart (Intelligent) Course" data-zh="山东省智慧课程 1 门">Shandong Province Smart (Intelligent) Course</li>
+        <li data-en="Shandong Province Quality Course for Graduate Students" data-zh="山东省研究生优质课程 1 门">Shandong Province Quality Course for Graduate Students</li>
+        <li data-en="Second Prize, Linyi Municipal Science &amp; Technology Progress Award (×2)" data-zh="临沂市科技进步奖二等奖 2 项">Second Prize, Linyi Municipal Science &amp; Technology Progress Award (×2)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Authorized Invention Patents" data-zh="授权发明专利">Authorized Invention Patents</h2>
+  <div class="text-block">
+    <p data-en="Holder of 12 authorized invention patents. Representative patents:" data-zh="授权发明专利 12 项，代表性专利：">Holder of 12 authorized invention patents. Representative patents:</p>
+  </div>
+  <div class="pub-item"><strong data-en="Abamectin TCM extract cream for treating mite disease and its preparation method" data-zh="一种治疗螨虫病的阿维菌素中药提取物乳膏剂及其制备方法">Abamectin TCM extract cream for treating mite disease and its preparation method</strong> (ZL201910193993.1)</div>
+  <div class="pub-item"><strong data-en="Metformin hydrochloride sustained-release chewable tablets and its preparation method" data-zh="一种盐酸二甲双胍缓释咀嚼片及其制备方法">Metformin hydrochloride sustained-release chewable tablets and its preparation method</strong> (201810003877.4)</div>
+  <div class="pub-item"><strong data-en="Coated pellets of organic acid components from honeysuckle (Lonicera japonica) and its preparation method" data-zh="一种金银花有机酸类成分微丸包衣颗粒及制备方法">Coated pellets of organic acid components from honeysuckle (Lonicera japonica) and its preparation method</strong> (201710590619.6)</div>
+
+  <h2 class="section-title" data-en="Selected Publications" data-zh="代表性论文">Selected Publications</h2>
+  <div class="text-block"><p data-en="Published 40+ academic papers. Representative corresponding-author papers:" data-zh="发表论文 40 余篇，代表性通讯作者论文：">Published 40+ academic papers. Representative corresponding-author papers:</p></div>
+  <div class="pub-item"><strong data-en="Optimization of ultrasonic-assisted extraction of total flavonoids from Bupleurum scorzonerifolium" data-zh="超声辅助提取黑柴胡总黄酮工艺优化研究">Optimization of ultrasonic-assisted extraction of total flavonoids from Bupleurum scorzonerifolium</strong> — <em>Corresponding Author</em>.</div>
+  <div class="pub-item"><strong data-en="Study on the effects of salvianolic acid B on proliferation, migration and apoptosis of HeLa cells" data-zh="丹参酚酸B对Hela细胞增殖、迁移及凋亡的研究">Study on the effects of salvianolic acid B on proliferation, migration and apoptosis of HeLa cells</strong> — <em>Corresponding Author</em>.</div>
+  <div class="pub-item"><strong data-en="Optimization of enzymatic-ultrasonic extraction of salvianolic acid B by response surface methodology" data-zh="响应面法优化酶超声提取丹参酚酸B的工艺条件">Optimization of enzymatic-ultrasonic extraction of salvianolic acid B by response surface methodology</strong> — <em>Corresponding Author</em>.</div>
+
+  <h2 class="section-title" data-en="Contact" data-zh="联系方式">Contact</h2>
+  <div class="academic-links">
+    <a href="mailto:lizhen8217@126.com">Email: lizhen8217@126.com</a>
+    <a href="tel:+8613854998138">Tel: +86 138 5499 8138</a>
+  </div>
+
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+(function(){
+  var lang='en';
+  var btn=document.getElementById('langToggle');
+  function setLang(n){
+    lang=n;
+    document.documentElement.lang = n==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){ el.innerHTML = el.dataset[n]; });
+    btn.textContent = n==='en' ? '中文' : 'EN';
+  }
+  btn.addEventListener('click', function(){ setLang(lang==='en'?'zh':'en'); });
+})();
+</script>
+
+</body>
+</html>

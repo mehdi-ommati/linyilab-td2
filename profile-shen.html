@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Shen Na | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background-color:#0a0a0a; color:#e0e0e0; line-height:1.6; }
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; }
+  .nav-left { display:flex; align-items:center; gap:20px; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; font-size:1.05rem; }
+  .back-btn:hover { text-decoration:underline; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; font-size:0.9rem; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+  .profile-hero { background-image:linear-gradient(rgba(0,0,0,0.75),rgba(10,10,10,1)),url('assets/images/shen-bg.jpg'); background-size:cover; background-position:center; padding:80px 40px; display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+  .hero-avatar { width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #00d4ff; box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+  .hero-text { max-width:820px; }
+  .hero-text h1 { font-size:2.8rem; margin:0 0 10px 0; color:#fff; }
+  .hero-text h2 { font-size:1.3rem; margin:0 0 18px 0; color:#00d4ff; font-weight:500; }
+  .hero-text p { font-size:1.05rem; color:#ccc; max-width:720px; }
+  .container { max-width:1100px; margin:0 auto; padding:60px 20px; }
+  .section-title { font-size:1.9rem; color:#fff; border-bottom:2px solid #00d4ff; padding-bottom:10px; margin-bottom:28px; display:inline-block; }
+  .sub-title { font-size:1.25rem; color:#00d4ff; margin:30px 0 18px 0; }
+  .text-block { font-size:1.02rem; color:#d0d0d0; margin-bottom:36px; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:26px; margin-bottom:46px; }
+  .card { background:#151515; padding:24px; border-radius:12px; border:1px solid #333; }
+  .card h3 { color:#00d4ff; margin-top:0; font-size:1.15rem; }
+  .card ul { padding-left:20px; color:#d0d0d0; margin:0; }
+  .card li { margin-bottom:9px; }
+  .pub-item { background:#111; padding:18px 20px; border-left:4px solid #00d4ff; margin-bottom:14px; border-radius:0 8px 8px 0; color:#d0d0d0; }
+  .pub-item strong { color:#fff; }
+  .pub-item em { color:#aaa; }
+  .timeline-item { border-left:2px solid #333; padding:0 0 22px 22px; position:relative; }
+  .timeline-item::before { content:''; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%; background:#00d4ff; }
+  .timeline-item .year { color:#00d4ff; font-weight:bold; font-size:0.95rem; }
+  .timeline-item .place { color:#fff; font-weight:600; }
+  .academic-links a { display:inline-block; margin:0 18px 12px 0; color:#00d4ff; text-decoration:none; font-weight:bold; }
+  .academic-links a:hover { text-decoration:underline; }
+  footer { text-align:center; padding:36px; border-top:1px solid #333; color:#666; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <div class="nav-left">
+    <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  </div>
+  <div class="nav-left">
+    <span style="color:#888;" data-en="School of Medicine · Linyi University" data-zh="临沂大学 · 医学院">School of Medicine · Linyi University</span>
+    <button class="lang-toggle" id="langToggle" type="button">中文</button>
+  </div>
+</nav>
+
+<header class="profile-hero">
+  <img src="assets/images/shen-placeholder.jpg" alt="Dr. Shen Na" class="hero-avatar">
+  <div class="hero-text">
+    <h1>Dr. Shen Na, Ph.D.</h1>
+    <h2 data-en="Lecturer · Master's Supervisor" data-zh="讲师 · 硕士生导师">Lecturer · Master's Supervisor</h2>
+    <p data-en="A lecturer and master's supervisor at Linyi University who earned her Ph.D. from Gansu Agricultural University in 2023. A core member of a Shandong Province 'Youth Innovation Team', she has published 30+ papers as first or corresponding author in journals such as Industrial Crops and Products, Food Bioscience, Journal of Ethnopharmacology and Food Chemistry. Her research focuses on the development of natural edible and medicinal resources, the impact of cultivation and processing on medicinal quality, and the screening of anti-fibrotic active components." data-zh="临沂大学讲师、硕士生导师，2023年毕业于甘肃农业大学获博士学位。山东省高等学校“青创团队计划”团队骨干成员，近年来以第一或通讯作者在 Industrial Crops and Products、Food Bioscience、Journal of Ethnopharmacology、Food Chemistry 等期刊发表论文 30 余篇。研究方向包括天然可食与药用资源开发利用、原料加工与品质评价、中药复方活性物质基础与药理作用，以及纤维化相关活性成分筛选。">A lecturer and master's supervisor at Linyi University who earned her Ph.D. from Gansu Agricultural University in 2023. A core member of a Shandong Province 'Youth Innovation Team', she has published 30+ papers as first or corresponding author in journals such as Industrial Crops and Products, Food Bioscience, Journal of Ethnopharmacology and Food Chemistry. Her research focuses on the development of natural edible and medicinal resources, the impact of cultivation and processing on medicinal quality, and the screening of anti-fibrotic active components.</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title" data-en="Honors &amp; Academic Service" data-zh="荣誉与学术服务">Honors &amp; Academic Service</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🏆 Honors" data-zh="🏆 荣誉称号">🏆 Honors</h3>
+      <ul>
+        <li data-en="Core member, Shandong Province 'Youth Innovation Team'" data-zh="山东省高等学校“青创团队计划”团队骨干成员">Core member, Shandong Province 'Youth Innovation Team'</li>
+        <li data-en="30+ papers as first / corresponding author" data-zh="以第一或通讯作者发表论文 30 余篇">30+ papers as first / corresponding author</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="📝 Academic Service" data-zh="📝 学术服务">📝 Academic Service</h3>
+      <ul>
+        <li data-en="Reviewer:" data-zh="审稿人：">Reviewer:</li>
+        <li><em>Food Chemistry</em></li>
+        <li><em>Industrial Crops and Products</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Interests" data-zh="主要研究方向">Research Interests</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🌿 Natural Edible &amp; Medicinal Resources" data-zh="🌿 天然可食与药用资源开发利用">🌿 Natural Edible &amp; Medicinal Resources</h3>
+      <p data-en="Natural pigments and unsaturated fatty acids in edible resources; development and utilization of natural medicinal resources and their active constituents." data-zh="关注天然食用色素和天然可食资源中的不饱和脂肪酸，开展天然药用资源及其活性成分的开发利用研究。">Natural pigments and unsaturated fatty acids in edible resources; development and utilization of natural medicinal resources and their active constituents.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🌱 Processing &amp; Quality Evaluation" data-zh="🌱 原料加工与品质评价">🌱 Processing &amp; Quality Evaluation</h3>
+      <p data-en="Effects of cultivation, harvesting, primary processing and preparation on medicinal quality and efficacy; changes of active components during rhubarb drying." data-zh="研究中药材栽培、采收、初加工和炮制对品质及药效的影响，关注大黄干燥过程中活性成分的变化。">Effects of cultivation, harvesting, primary processing and preparation on medicinal quality and efficacy; changes of active components during rhubarb drying.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🧪 TCM Compound Mechanisms" data-zh="🧪 中药复方活性物质基础与药理作用">🧪 TCM Compound Mechanisms</h3>
+      <p data-en="Active-substance basis and mechanisms of TCM compounds in treating complex diseases." data-zh="研究中药复方治疗复杂疾病的活性物质基础及作用机制。">Active-substance basis and mechanisms of TCM compounds in treating complex diseases.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🎯 Anti-Fibrotic Components" data-zh="🎯 纤维化相关活性成分筛选">🎯 Anti-Fibrotic Components</h3>
+      <p data-en="Screening of targeted drugs against organ/tissue fibrosis and elucidation of their mechanisms." data-zh="开展组织器官纤维化靶向药物筛选与作用机制研究。">Screening of targeted drugs against organ/tissue fibrosis and elucidation of their mechanisms.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Education &amp; Work Experience" data-zh="教育与工作经历">Education &amp; Work Experience</h2>
+  <div class="text-block">
+    <div class="timeline-item"><span class="year" data-en="Present" data-zh="现任">Present</span> — <span class="place" data-en="Lecturer &amp; Master's Supervisor, Linyi University" data-zh="临沂大学，讲师、硕士生导师">Lecturer &amp; Master's Supervisor, Linyi University</span></div>
+    <div class="timeline-item"><span class="year">2023</span> — <span class="place" data-en="Ph.D., Gansu Agricultural University" data-zh="甘肃农业大学，获博士学位">Ph.D., Gansu Agricultural University</span></div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Projects" data-zh="主持科研项目">Research Projects</h2>
+  <div class="text-block">
+    <ul style="padding-left:20px; color:#d0d0d0;">
+      <li data-en="Shandong Provincial Natural Science Foundation, Youth Project (Category C), 2026–2028, active, PI." data-zh="山东省自然科学基金青年（C类）项目，2026–2028 年，在研，主持。">Shandong Provincial Natural Science Foundation, Youth Project (Category C), 2026–2028, active, PI.</li>
+      <li data-en="Linyi University High-Level Doctoral Start-up Fund, 2023–2028, active, PI." data-zh="临沂大学高水平博士启动基金，2023–2028 年，在研，主持。">Linyi University High-Level Doctoral Start-up Fund, 2023–2028, active, PI.</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title" data-en="Selected Publications" data-zh="代表性论文">Selected Publications</h2>
+  <div class="text-block"><p data-en="(* = corresponding author)" data-zh="（* 为通讯作者）">(* = corresponding author)</p></div>
+
+  <h3 class="sub-title" data-en="Natural Edible Resources, Processing &amp; Utilization" data-zh="天然可食资源、原料加工与资源利用">Natural Edible Resources, Processing &amp; Utilization</h3>
+  <div class="pub-item"><strong>Na Shen</strong>, Jiani Ren, Yanxia Liu, Wanqing Sun, Yuanrong Li, Huawei Xin*, Yulei Cui* — Natural edible pigments: a comprehensive review of resource, chemical classification, biosynthesis pathway, separation methods and application. <em>Food Chemistry</em>, 2022, 403, 134422.</div>
+  <div class="pub-item">Yao Liu, <strong>Na Shen</strong>, Huawei Xin, Lili Yu, Qing Xu, Yulei Cui* — Unsaturated fatty acids in natural edible resources: classification, resources, biosynthesis, biological activities and application. <em>Food Bioscience</em>, 2023, 53, 102790. <span style="color:#00d4ff; font-weight:bold;">(ESI Highly-Cited Paper)</span></div>
+  <div class="pub-item"><strong>Na Shen</strong>, Xinyang Su, Huawei Xin, Yulei Cui* — Profiling dynamic alterations of bioactive metabolites and quinones in response to moisture loss stress during the drying process of rhubarb. <em>Food Bioscience</em>, 2025, 72, 107570.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Yuan Chen*, Fengxia Guo, Yulei Cui*, Mu Wei, Zhiqiang Cheng — Influence of different drying methods coupled with process modes on physicochemical qualities and anthraquinones of <em>Rheum palmatum</em> L. <em>LWT – Food Science and Technology</em>, 2022, 170, 114021.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Wenhua Xu*, Fengxia Guo, Yulei Cui*, Yuan Chen*, Xinyang Su — Effect of fertilizer and harvesting stage on growth and bioactive compounds of <em>Rheum tanguticum</em>. <em>Journal of Plant Nutrition</em>, 2023. DOI: 10.1080/01904167.2023.2232407.</div>
+  <div class="pub-item">Yanxia Liu, Huawei Xin, Yunchao Zhang, Fengyuan Che, <strong>Na Shen*</strong>, Yulei Cui* — Leaves, seeds and exocarp of <em>Ginkgo biloba</em> L.: traditional uses, phytochemistry, pharmacology, resource utilization and toxicity. <em>Journal of Ethnopharmacology</em>, 2022, 298, 115645.</div>
+  <div class="pub-item">Yanxia Liu, Huawei Xin, Wenli Li, <strong>Na Shen*</strong>, Yulei Cui* — <em>Ginkgo biloba</em> endopleura: an unexplored industrial waste as a source of flavonoids, lipids and anti-lung-cancer compounds. <em>Industrial Crops and Products</em>, 2022, 189, 115851.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Yanxia Liu, Yulei Cui*, Huawei Xin — Large-scale targeted isolation of biflavonoids from industrial waste <em>Ginkgo biloba</em> exocarp using two-dimensional chromatography coupled with macroporous adsorption resin. <em>Industrial Crops and Products</em>, 2022, 175, 114264.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Yuanrong Li, Yanxia Liu, Yao Liu, Huawei Xin, Yulei Cui* — <em>Gypsophila oldhamiana</em> leaves as a potential industrial resource of lipids, alkaloids, flavonoids and anti-osteoporosis components. <em>Industrial Crops and Products</em>, 2023, 196, 116510.</div>
+
+  <h3 class="sub-title" data-en="Active Components &amp; Pharmacological Mechanisms" data-zh="活性成分与药理机制">Active Components &amp; Pharmacological Mechanisms</h3>
+  <div class="pub-item">Lili Yu, Zhonghua Li, Huawei Xin, <strong>Na Shen*</strong>, Tao Yan*, Yulei Cui* — Valorization of <em>Euphorbia helioscopia</em> seeds as a lipid-rich resource with anti-EMT activity: a UPLC-ESI-MS/MS metabolomics approach. <em>Industrial Crops and Products</em>, 2026, 243, 123048.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Yanxia Liu, Ziyao Shao, Huawei Xin, Jun Ma*, Yulei Cui* — Phytochemical constituents from the green walnut husk of <em>Juglans mandshurica</em>. <em>Chemistry of Natural Compounds</em>, 2024, 60(6), 1123–1125.</div>
+  <div class="pub-item"><strong>Na Shen</strong>, Ziyao Shao, Huawei Xin, Fengyuan Che*, Yulei Cui* — Exploring TβRI inhibitors from <em>Arenaria kansuensis</em> based on 3D-QSAR, molecular docking and molecular dynamics, and anti-pulmonary fibrosis mechanism validation. <em>Journal of Ethnopharmacology</em>, 2025, 337, 118788.</div>
+
+  <h2 class="section-title" data-en="Scientific Achievements, Patents &amp; Student Mentoring" data-zh="科技成果、专利与指导学生">Scientific Achievements, Patents &amp; Student Mentoring</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🔬 Provincial Sci-Tech Achievements" data-zh="🔬 省级科技成果">🔬 Provincial Sci-Tech Achievements</h3>
+      <ul>
+        <li data-en="Integrated cultivation &amp; demonstration of authentic Qinghai rhubarb (Qinghai S&amp;T Dept; 2nd contributor)" data-zh="青海道地药材大黄种植技术集成与示范（青海省科技厅，第二完成人）">Integrated cultivation &amp; demonstration of authentic Qinghai rhubarb (Qinghai S&amp;T Dept; 2nd contributor)</li>
+        <li data-en="Material basis of Qinghai Ribes sugar-tea with lipid-lowering activity (Qinghai S&amp;T Dept; 3rd contributor)" data-zh="基于降脂活性的青海糖茶藨物质基础研究（青海省科技厅，第三完成人）">Material basis of Qinghai Ribes sugar-tea with lipid-lowering activity (Qinghai S&amp;T Dept; 3rd contributor)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="📜 Patents" data-zh="📜 专利">📜 Patents</h3>
+      <ul>
+        <li><em>Euphorbia helioscopia</em> seed extract &amp; anti-lung-cancer application (CN202510807189.3)</li>
+        <li><em>Ginkgo</em> endopleura extract &amp; anti-pulmonary-fibrosis application (CN202510728440.7)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 data-en="🎓 Student Mentoring Awards" data-zh="🎓 指导学生获奖">🎓 Student Mentoring Awards</h3>
+      <ul>
+        <li data-en="Jiawendi (2021 B.Sc. Pharmacy) — 2nd Prize, Shandong Undergraduate Pharmaceutical Biotechnology Skills Competition (Standardized Operation)" data-zh="贾文迪（2021 级药学本科）— 山东省大学生医药生物技术技能大赛操作规范二等奖">Jiawendi (2021 B.Sc. Pharmacy) — 2nd Prize, Shandong Undergraduate Pharmaceutical Biotechnology Skills Competition (Standardized Operation)</li>
+        <li data-en="Liu Yao, Sun Ting, Mou Jingyi, Zhang Yuanyuan (2020 B.Sc. Pharmacy) — 3rd Prize, Innovation Competition" data-zh="刘耀、孙婷、牟晶一、张圆圆（2020 级药学本科）— 山东省大学生医药生物技术技能大赛创新大赛三等奖">Liu Yao, Sun Ting, Mou Jingyi, Zhang Yuanyuan (2020 B.Sc. Pharmacy) — 3rd Prize, Innovation Competition</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Contact &amp; Academic Profiles" data-zh="联系方式与学术主页">Contact &amp; Academic Profiles</h2>
+  <div class="academic-links">
+    <a href="https://yxy.lyu.edu.cn/_t593/sn/list.htm" target="_blank" data-en="Official Linyi University Profile ↗" data-zh="临沂大学官方主页 ↗">Official Linyi University Profile ↗</a>
+  </div>
+
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+(function(){
+  var lang='en';
+  var btn=document.getElementById('langToggle');
+  function setLang(n){
+    lang=n;
+    document.documentElement.lang = n==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){ el.innerHTML = el.dataset[n]; });
+    btn.textContent = n==='en' ? '中文' : 'EN';
+  }
+  btn.addEventListener('click', function(){ setLang(lang==='en'?'zh':'en'); });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prof. Huawei Xin | Targeted Drug Discovery & Delivery Lab</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { margin:0; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background-color:#0a0a0a; color:#e0e0e0; line-height:1.6; }
+  .profile-nav { padding:20px 40px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; }
+  .nav-left { display:flex; align-items:center; gap:20px; }
+  .back-btn { color:#00d4ff; text-decoration:none; font-weight:bold; font-size:1.05rem; }
+  .back-btn:hover { text-decoration:underline; }
+  .lang-toggle { background:transparent; color:#00d4ff; border:1px solid #00d4ff; border-radius:20px; padding:6px 16px; cursor:pointer; font-weight:bold; font-size:0.9rem; }
+  .lang-toggle:hover { background:#00d4ff; color:#000; }
+  .profile-hero { background-image:linear-gradient(rgba(0,0,0,0.75),rgba(10,10,10,1)),url('assets/images/xin-bg.jpg'); background-size:cover; background-position:center; padding:80px 40px; display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+  .hero-avatar { width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #00d4ff; box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+  .hero-text { max-width:820px; }
+  .hero-text h1 { font-size:2.8rem; margin:0 0 10px 0; color:#fff; }
+  .hero-text h2 { font-size:1.3rem; margin:0 0 18px 0; color:#00d4ff; font-weight:500; }
+  .hero-text p { font-size:1.05rem; color:#ccc; max-width:720px; }
+  .container { max-width:1100px; margin:0 auto; padding:60px 20px; }
+  .section-title { font-size:1.9rem; color:#fff; border-bottom:2px solid #00d4ff; padding-bottom:10px; margin-bottom:28px; display:inline-block; }
+  .text-block { font-size:1.02rem; color:#d0d0d0; margin-bottom:36px; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:26px; margin-bottom:46px; }
+  .card { background:#151515; padding:24px; border-radius:12px; border:1px solid #333; }
+  .card h3 { color:#00d4ff; margin-top:0; font-size:1.15rem; }
+  .card ul { padding-left:20px; color:#d0d0d0; margin:0; }
+  .card li { margin-bottom:9px; }
+  .pub-item { background:#111; padding:18px 20px; border-left:4px solid #00d4ff; margin-bottom:14px; border-radius:0 8px 8px 0; color:#d0d0d0; }
+  .pub-item strong { color:#fff; }
+  .pub-item em { color:#aaa; }
+  .timeline-item { border-left:2px solid #333; padding:0 0 22px 22px; position:relative; }
+  .timeline-item::before { content:''; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%; background:#00d4ff; }
+  .timeline-item .year { color:#00d4ff; font-weight:bold; font-size:0.95rem; }
+  .timeline-item .place { color:#fff; font-weight:600; }
+  .timeline-item .desc { color:#bbb; font-size:0.95rem; }
+  .academic-links a { display:inline-block; margin:0 18px 12px 0; color:#00d4ff; text-decoration:none; font-weight:bold; }
+  .academic-links a:hover { text-decoration:underline; }
+  footer { text-align:center; padding:36px; border-top:1px solid #333; color:#666; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<nav class="profile-nav">
+  <div class="nav-left">
+    <a href="index.html" class="back-btn" data-en="← Back to Laboratory Homepage" data-zh="← 返回实验室首页">← Back to Laboratory Homepage</a>
+  </div>
+  <div class="nav-left">
+    <span style="color:#888;" data-en="School of Medicine · Linyi University" data-zh="临沂大学 · 医学院">School of Medicine · Linyi University</span>
+    <button class="lang-toggle" id="langToggle" type="button">中文</button>
+  </div>
+</nav>
+
+<header class="profile-hero">
+  <img src="assets/images/xin-placeholder.jpg" alt="Prof. Huawei Xin" class="hero-avatar">
+  <div class="hero-text">
+    <h1>Prof. Huawei Xin, Ph.D.</h1>
+    <h2 data-en="Head of Laboratory · Director, Linyi Municipal Key Laboratory of Targeted Drugs &amp; Drug Delivery Systems" data-zh="实验室主任 · 临沂市靶向药物及递药系统重点实验室主任">Head of Laboratory · Director, Linyi Municipal Key Laboratory of Targeted Drugs &amp; Drug Delivery Systems</h2>
+    <p data-en="A senior scientist in molecular oncology, targeted therapeutics and molecular pharmacognosy, with a research career spanning RIKEN (Japan), INSERM (France), Baylor College of Medicine and MD Anderson Cancer Center (USA), Tsinghua University and Wuhan University of Science and Technology. His work has been published in Nature, Nature Structural &amp; Molecular Biology, PNAS, The Journal of Biological Chemistry and Nature Cell Biology." data-zh="资深科学家，长期从事肿瘤分子机制、靶向治疗与分子生药学研究，曾在日本理化学研究所（RIKEN）、法国国家健康与医学研究院（INSERM）、美国贝勒医学院、MD Anderson 癌症中心、清华大学及武汉科技大学从事研究工作。研究成果发表于 Nature、Nature Structural &amp; Molecular Biology、PNAS、The Journal of Biological Chemistry 及 Nature Cell Biology 等国际期刊。">A senior scientist in molecular oncology, targeted therapeutics and molecular pharmacognosy, with a research career spanning RIKEN (Japan), INSERM (France), Baylor College of Medicine and MD Anderson Cancer Center (USA), Tsinghua University and Wuhan University of Science and Technology. His work has been published in Nature, Nature Structural &amp; Molecular Biology, PNAS, The Journal of Biological Chemistry and Nature Cell Biology.</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title" data-en="Education" data-zh="教育背景">Education</h2>
+  <div class="text-block">
+    <div class="timeline-item"><span class="year">2000</span> — <span class="place" data-en="Ph.D., Institute of Microbiology, Chinese Academy of Sciences" data-zh="博士，中国科学院微生物研究所">Ph.D., Institute of Microbiology, Chinese Academy of Sciences</span></div>
+    <div class="timeline-item"><span class="year">1995</span> — <span class="place" data-en="M.Sc., Institute of Botany, Chinese Academy of Sciences" data-zh="硕士，中国科学院植物研究所">M.Sc., Institute of Botany, Chinese Academy of Sciences</span></div>
+    <div class="timeline-item"><span class="year">1992</span> — <span class="place" data-en="B.Sc., Lanzhou University" data-zh="学士，兰州大学">B.Sc., Lanzhou University</span></div>
+  </div>
+
+  <h2 class="section-title" data-en="Research Career" data-zh="科研经历">Research Career</h2>
+  <div class="text-block">
+    <p data-en="During and after his doctoral studies, Prof. Xin conducted research at several renowned institutions worldwide, including RIKEN (Japan), INSERM (France), Baylor College of Medicine (USA), MD Anderson Cancer Center (USA), Tsinghua University and Wuhan University of Science and Technology. In January 2018, he joined the School of Pharmacy, Linyi University." data-zh="攻读博士学位期间及毕业后，辛化伟教授曾在国内外多所著名院校和研究机构从事研究工作，包括日本理化学研究所（RIKEN）、法国国家健康与医学研究院（INSERM）、美国贝勒医学院（BCM）、MD Anderson 癌症中心（MDACC）、清华大学及武汉科技大学。2018 年 1 月加入临沂大学药学院工作。">During and after his doctoral studies, Prof. Xin conducted research at several renowned institutions worldwide, including RIKEN (Japan), INSERM (France), Baylor College of Medicine (USA), MD Anderson Cancer Center (USA), Tsinghua University and Wuhan University of Science and Technology. In January 2018, he joined the School of Pharmacy, Linyi University.</p>
+  </div>
+
+  <h2 class="section-title" data-en="Research Interests" data-zh="主要研究领域">Research Interests</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3 data-en="🎯 Tumorigenesis &amp; Molecular Markers" data-zh="🎯 肿瘤发生机制与分子标识物">🎯 Tumorigenesis &amp; Molecular Markers</h3>
+      <p data-en="Molecular mechanisms of tumor occurrence and development; discovery of tumor molecular markers." data-zh="从事肿瘤发生发展的分子机制研究及肿瘤分子标识物的发掘。">Molecular mechanisms of tumor occurrence and development; discovery of tumor molecular markers.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="💊 Targeted &amp; Immuno-Theranostics" data-zh="💊 靶向与免疫诊疗">💊 Targeted &amp; Immuno-Theranostics</h3>
+      <p data-en="Research and development of targeted and immuno-theranostic reagents, drugs and drug delivery systems." data-zh="靶向和免疫诊疗试剂、药物及递药系统的研究与开发。">Research and development of targeted and immuno-theranostic reagents, drugs and drug delivery systems.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🌿 Natural Anti-Tumor Products" data-zh="🌿 天然药物抗肿瘤">🌿 Natural Anti-Tumor Products</h3>
+      <p data-en="Mechanistic studies on the anti-tumor activity of natural and medicinal products." data-zh="天然药物抗肿瘤机制研究。">Mechanistic studies on the anti-tumor activity of natural and medicinal products.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="🧬 Molecular Pharmacognosy" data-zh="🧬 分子生药学">🧬 Molecular Pharmacognosy</h3>
+      <p data-en="Elucidation of biosynthetic pathways of bioactive constituents in medicinal plants (e.g., Lonicera japonica)." data-zh="药用植物活性成分生物合成途径解析（如金银花）。">Elucidation of biosynthetic pathways of bioactive constituents in medicinal plants (e.g., Lonicera japonica).</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" data-en="Selected Scientific Achievements" data-zh="主要研究成果">Selected Scientific Achievements</h2>
+  <div class="pub-item"><strong data-en="Telomere &amp; telomerase biology:" data-zh="端粒与端粒酶生物学：">Telomere &amp; telomerase biology:</strong> <span data-en="internationally influential progress on the molecular mechanism of telomere structure and the telomere–telomerase connection, published in" data-zh="在阐明端粒结构与端粒–端粒酶联系的分子机制方面取得具有国际影响力的进展，论文发表于">internationally influential progress on the molecular mechanism of telomere structure and the telomere–telomerase connection, published in</span> <em>Nature</em>, <em>Nature Structural &amp; Molecular Biology</em>, <em>PNAS</em>.</div>
+  <div class="pub-item"><strong data-en="Epigenetics of stem &amp; tumor cells:" data-zh="干细胞与肿瘤细胞的表观遗传学：">Epigenetics of stem &amp; tumor cells:</strong> <span data-en="cooperation of DNA methylation and histone-modifier complexes and transcription factor–chromatin modifier complexes, published in" data-zh="DNA 甲基化与组蛋白修饰酶复合体的协同作用及转录因子–染色质修饰酶复合体的结构与机制，论文发表于">cooperation of DNA methylation and histone-modifier complexes and transcription factor–chromatin modifier complexes, published in</span> <em>The Journal of Biological Chemistry</em>, <em>Nature Cell Biology</em>.</div>
+  <div class="pub-item"><strong data-en="Protein glycolipid modification &amp; brain tumor proteins:" data-zh="蛋白质糖脂化修饰与脑肿瘤蛋白：">Protein glycolipid modification &amp; brain tumor proteins:</strong> <span data-en="GPI (glycosylphosphatidylinositol) modification and malignant brain tumor domain proteins, published in" data-zh="糖基磷脂酰肌醇（GPI）修饰作用及恶性脑肿瘤结构域蛋白功能研究，论文发表于">GPI (glycosylphosphatidylinositol) modification and malignant brain tumor domain proteins, published in</span> <em>Molecular Genetics and Genomics</em>, <em>Frontiers in Bioscience</em>.</div>
+  <div class="pub-item"><strong data-en="Nanobody technology:" data-zh="纳米抗体技术：">Nanobody technology:</strong> <span data-en="established nanobody and antibody-scaffold peptide-grafting technology, published in" data-zh="建立了纳米抗体及类抗体蛋白质骨架–结合多肽嫁接技术，论文发表于">established nanobody and antibody-scaffold peptide-grafting technology, published in</span> <em>Chinese Journal of Biotechnology</em>.</div>
+  <div class="pub-item"><strong data-en="Medicinal plant biosynthesis:" data-zh="药用植物生物合成：">Medicinal plant biosynthesis:</strong> <span data-en="initial progress on the biosynthetic regulation of active components in" data-zh="在金银花药用活性成分的生物合成调控研究中取得初步进展。">initial progress on the biosynthetic regulation of active components in</span> <em>Lonicera japonica</em> (honeysuckle).</div>
+
+  <h2 class="section-title" data-en="Courses Taught" data-zh="主讲课程">Courses Taught</h2>
+  <div class="text-block">
+    <ul style="padding-left:20px; color:#d0d0d0;">
+      <li data-en="Pharmacogenomics" data-zh="药物基因组学">Pharmacogenomics</li>
+      <li data-en="Chemical Biology" data-zh="化学生物学">Chemical Biology</li>
+      <li data-en="Immunology (planned)" data-zh="免疫学（拟开设）">Immunology (planned)</li>
+    </ul>
+  </div>
+
+  <h2 class="section-title" data-en="Contact" data-zh="联系方式">Contact</h2>
+  <div class="academic-links">
+    <a href="mailto:mehdi_ommati@lyu.edu.cn" data-en="Email via Laboratory Contact ↗" data-zh="通过实验室邮箱联系 ↗">Email via Laboratory Contact ↗</a>
+    <a href="https://yxy.lyu.edu.cn/2019/0902/c9441a146576/page.htm" target="_blank" data-en="Official Linyi University Profile ↗" data-zh="临沂大学官方主页 ↗">Official Linyi University Profile ↗</a>
+  </div>
+
+</div>
+
+<footer>
+  <p data-en="© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University" data-zh="© 2026 靶向药物发现与递送实验室 · 临沂大学">© 2026 Laboratory of Targeted Drug Discovery and Delivery · Linyi University</p>
+</footer>
+
+<script>
+(function(){
+  var lang='en';
+  var btn=document.getElementById('langToggle');
+  function setLang(n){
+    lang=n;
+    document.documentElement.lang = n==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(function(el){ el.innerHTML = el.dataset[n]; });
+    btn.textContent = n==='en' ? '中文' : 'EN';
+  }
+  btn.addEventListener('click', function(){ setLang(lang==='en'?'zh':'en'); });
+})();
+</script>
+
+</body>
+</html>
