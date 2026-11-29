@@ -452,4 +452,22 @@
   })();
   </script>
 </body>
+  <script>
+(function(){
+  var KEY="td2-linyi-lab-2026";
+  var totalEl=document.getElementById("visitTotal"), todayEl=document.getElementById("visitToday");
+  if(!totalEl) return;
+  function get(url){
+    return Promise.race([
+      fetch(url).then(function(r){return r.text();}),
+      new Promise(function(_,rej){setTimeout(rej,3000);})
+    ]);
+  }
+  var today=new Date().toISOString().slice(0,10);
+  fetch("https://abacus.jasoncameron.dev/hit/"+KEY).catch(function(){});
+  get("https://abacus.jasoncameron.dev/value/"+KEY).then(function(n){totalEl.textContent=Number(n).toLocaleString();}).catch(function(){});
+  fetch("https://abacus.jasoncameron.dev/hit/"+KEY+"-"+today).catch(function(){});
+  get("https://abacus.jasoncameron.dev/value/"+KEY+"-"+today).then(function(n){todayEl.textContent=Number(n).toLocaleString();}).catch(function(){});
+})();
+</script>
 </html>
