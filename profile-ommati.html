@@ -75,7 +75,7 @@
             box-shadow: 0 6px 16px rgba(0,212,255,0.35);
         }
 
-        /* ===== NEW: Book covers — cover on left, text on right ===== */
+        /* ===== Book covers — cover on left, text on right ===== */
         .books-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
@@ -108,6 +108,22 @@
         .book-info { flex: 1; min-width: 0; }
         .book-info h3 { color: #00d4ff; margin-top: 0; }
         .book-info p { margin: 0; }
+
+        /* ===== Book trailer: play badge on cover ===== */
+        .book-cover-wrap{position:relative;flex-shrink:0;cursor:pointer;border-radius:6px;line-height:0}
+        .book-cover-wrap .play-badge{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.28);border-radius:6px;opacity:0;transition:opacity .25s}
+        .book-cover-wrap:hover .play-badge,.book-cover-wrap:focus .play-badge{opacity:1}
+        .play-badge span{width:56px;height:56px;border-radius:50%;background:rgba(0,212,255,.92);display:flex;align-items:center;justify-content:center;color:#000;font-size:22px;padding-left:4px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+        .book-trailer-hint{display:block;font-size:.8rem;color:#888;margin-top:8px;text-align:center}
+
+        /* ===== Video lightbox (modal) ===== */
+        .video-modal{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:1000;padding:20px}
+        .video-modal.active{display:flex}
+        .video-modal-content{position:relative;width:min(920px,95vw);background:#000;border-radius:14px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.7)}
+        .video-modal-content video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+        .video-modal-content .modal-title{position:absolute;top:0;left:0;right:0;padding:14px 18px;font-size:.95rem;color:#fff;background:linear-gradient(180deg,rgba(0,0,0,.7),transparent);pointer-events:none}
+        .modal-close{position:absolute;top:12px;right:12px;width:38px;height:38px;border:0;border-radius:50%;background:#00d4ff;color:#000;font-size:22px;line-height:1;cursor:pointer;z-index:2;transition:background .2s}
+        .modal-close:hover{background:#fff}
 
         /* Mobile: stack cover above text, keep ratio */
         @media (max-width: 600px) {
@@ -177,8 +193,54 @@
             </div>
         </div>
 
+        <!-- TEACHING & COURSES SECTION -->
+        <section style="padding: 60px 20px; background: #f7f9f8; color: #102a3a; border: 1px solid #e2e8e8; border-radius: 12px; margin: 40px 0;">
+          <div style="max-width: 1000px; margin: 0 auto;">
+            <p style="font-size: 11px; letter-spacing: 0.2em; color: #168f8c; font-weight: 700; text-transform: uppercase; margin-bottom: 10px;">TEACHING & COURSES</p>
+            <h2 style="font: 600 clamp(28px, 4vw, 42px)/1.1 Manrope, sans-serif; letter-spacing: -0.05em; margin: 0 0 40px 0; color: #102a3a;">Academic Teaching & <span style="color: #168f8c;">Supervision</span></h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px;">
+              
+              <!-- Column 1: Medical -->
+              <div>
+                <h3 style="color: #00a8cc; font-size: 1.1rem; border-bottom: 2px solid #00a8cc; padding-bottom: 8px; margin-bottom: 20px; font-weight: 600;">Medical & Pharmaceutical Sciences</h3>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Medicinal Chemistry</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Microbiology and Immunology</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Fundamentals and Modern Toxicology</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">English for Pharmacy (Traditional Chinese Medicine)</li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Biological/Vet -->
+              <div>
+                <h3 style="color: #00a8cc; font-size: 1.1rem; border-bottom: 2px solid #00a8cc; padding-bottom: 8px; margin-bottom: 20px; font-weight: 600;">Biological & Animal Sciences</h3>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Animal Reproduction and Neuroendocrinology</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Reproductive Technologies</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Developmental Biology (Theory and Laboratory)</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Applied Animal Science</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Animal Science Field Practice</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Applied Poultry Production</li>
+                </ul>
+              </div>
+
+              <!-- Column 3: Skills & English -->
+              <div>
+                <h3 style="color: #00a8cc; font-size: 1.1rem; border-bottom: 2px solid #00a8cc; padding-bottom: 8px; margin-bottom: 20px; font-weight: 600;">Academic Skills & English</h3>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Scientific Manuscript Writing</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Specialized English for Veterinary Medicine (Graduate)</li>
+                  <li style="margin-bottom: 12px; color: #506572; font-size: 0.95rem; line-height: 1.5;">Specialized English for Biology (Graduate)</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
         <!-- Selected High-Impact Publications -->
-        <h2 class="section-title">Selected High-Impact Publications</h2>
+        <h2 class="section-title" style="margin-top: 60px;">Selected High-Impact Publications</h2>
 
         <div class="pub-item">
             Meng, H., <strong>Ommati, M. M.</strong> (Co-first Author), Li, J., Heidari, R., Zhao, W., Wang, H-W., Zhou, B. (2026). Fluoride Toxicodynamics and Interactions with Co-Contaminants: Mechanistic Insights with Implications for Agricultural Systems and Food Safety. <em>Journal of Agricultural and Food Chemistry</em>. DOI: 10.1021/acs.jafc.6c01386
@@ -221,14 +283,16 @@
             <a href="https://scholar.google.com/citations?user=GpySlVMAAAAJ&hl=en&oi=ao" target="_blank" style="color: #00d4ff; font-weight: bold; text-decoration: none; font-size: 1.1rem;">View all 250+ publications on Google Scholar →</a>
         </p>
 
-        <!-- Authored & Edited Books (with covers) -->
+        <!-- Authored & Edited Books (with video trailers) -->
         <h2 class="section-title" style="margin-top: 60px;">Authored & Edited Books</h2>
+        <p style="color:#888; font-size:.9rem; margin:-15px 0 25px 0;">▶ Click a book cover to watch its 60-second trailer.</p>
         <div class="books-grid">
 
             <div class="book-card">
-                <a class="book-cover-link" href="https://www.benthamscience.com/ebook_volume/4192" target="_blank" rel="noopener" aria-label="Nanotechnology and Reproductive Health on Bentham Science">
+                <div class="book-cover-wrap" data-video="modal-nanotech" role="button" tabindex="0" aria-label="Watch trailer: Nanotechnology and Reproductive Health">
                     <img class="book-cover" src="assets/images/book-nanotech.jpg" alt="Nanotechnology and Reproductive Health cover">
-                </a>
+                    <div class="play-badge"><span>▶</span></div>
+                </div>
                 <div class="book-info">
                     <h3>Nanotechnology and Reproductive Health (2026)</h3>
                     <p><strong>Editor:</strong> Ommati, M. M.<br>
@@ -240,9 +304,10 @@
             </div>
 
             <div class="book-card">
-                <a class="book-cover-link" href="https://www.benthamscience.com/ebook_volume/3888" target="_blank" rel="noopener" aria-label="Biology for Students on Bentham Science">
+                <div class="book-cover-wrap" data-video="modal-biology" role="button" tabindex="0" aria-label="Watch trailer: Biology for Students">
                     <img class="book-cover" src="assets/images/book-biology.jpg" alt="Biology for Students cover">
-                </a>
+                    <div class="play-badge"><span>▶</span></div>
+                </div>
                 <div class="book-info">
                     <h3>Biology for Students (2024)</h3>
                     <p><strong>Author:</strong> Ommati, M. M.<br>
@@ -254,9 +319,10 @@
             </div>
 
             <div class="book-card">
-                <a class="book-cover-link" href="https://www.benthamscience.com/ebook_volume/3484" target="_blank" rel="noopener" aria-label="Taurine and the Mitochondria on Bentham Science">
+                <div class="book-cover-wrap" data-video="modal-taurine" role="button" tabindex="0" aria-label="Watch trailer: Taurine and the Mitochondria">
                     <img class="book-cover" src="assets/images/book-taurine.jpg" alt="Taurine and the Mitochondria cover">
-                </a>
+                    <div class="play-badge"><span>▶</span></div>
+                </div>
                 <div class="book-info">
                     <h3>Taurine and the Mitochondria (2023)</h3>
                     <p><strong>Editors:</strong> Ommati, M. M. &amp; Heidari, R.<br>
@@ -343,6 +409,50 @@
             设计与开发：Mohammad Mehdi Ommati 教授 · 版权所有，未经授权禁止复制或传播
         </p>
     </footer>
+
+    <!-- ===== Book trailer modals ===== -->
+    <div class="video-modal" id="modal-biology">
+      <div class="video-modal-content">
+        <button class="modal-close" aria-label="Close video">×</button>
+        <span class="modal-title">Biology for Students — Trailer</span>
+        <video controls preload="none" playsinline poster="assets/images/book-biology.jpg">
+          <source src="assets/video/book-biology.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+    <div class="video-modal" id="modal-nanotech">
+      <div class="video-modal-content">
+        <button class="modal-close" aria-label="Close video">×</button>
+        <span class="modal-title">Nanotechnology and Reproductive Health — Trailer</span>
+        <video controls preload="none" playsinline poster="assets/images/book-nanotech.jpg">
+          <source src="assets/video/book-nanotech.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+    <div class="video-modal" id="modal-taurine">
+      <div class="video-modal-content">
+        <button class="modal-close" aria-label="Close video">×</button>
+        <span class="modal-title">Taurine and the Mitochondria — Trailer</span>
+        <video controls preload="none" playsinline poster="assets/images/book-taurine.jpg">
+          <source src="assets/video/book-taurine.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <script>
+    (function(){
+      function open(id){ var m=document.getElementById(id); if(m){ m.classList.add('active'); } }
+      function close(m){ m.classList.remove('active'); var v=m.querySelector('video'); if(v){ v.pause(); } }
+      document.querySelectorAll('[data-video]').forEach(function(el){
+        el.addEventListener('click', function(){ open(el.getAttribute('data-video')); });
+        el.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(el.getAttribute('data-video')); } });
+      });
+      document.querySelectorAll('.video-modal').forEach(function(m){
+        m.addEventListener('click', function(e){ if(e.target===m || e.target.classList.contains('modal-close')){ close(m); } });
+      });
+      document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ document.querySelectorAll('.video-modal.active').forEach(close); } });
+    })();
+    </script>
 
 </body>
 </html>
